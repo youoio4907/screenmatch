@@ -30,3 +30,7 @@ outputs/yolo_logo_comparison_2026-11-29/package/datasets/
 /outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage70/student_fp32.pt
 /outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage70/student_fp32_reference.npz
 /outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/teacher_head.pt
+
+# Optional training teacher and resumable download cache
+external/visualphishnet/visualphishnet.pt
+.download-cache/

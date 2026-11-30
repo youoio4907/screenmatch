@@ -1,0 +1,28 @@
+{
+  "base_url": "https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/",
+  "output": "external/visualphishnet/visualphishnet.pt",
+  "sha256": "870b8c2c281feebce6a21ae3ec4735d8bc57570e671ab45c9738426e06891bf9",
+  "size": 68308413,
+  "parts": [
+    {
+      "name": "VisualPhishNet-teacher.pt.part01",
+      "size": 18874368,
+      "sha256": "4710b6cfdf23243ff0b5877b97ac82d52cc4e5177cb72bd9111d42683c6aabcb"
+    },
+    {
+      "name": "VisualPhishNet-teacher.pt.part02",
+      "size": 18874368,
+      "sha256": "4e59f5bb226ae32dc234dc76e1a7271ed5c8febf7bf91f412b49ad07bfd073bc"
+    },
+    {
+      "name": "VisualPhishNet-teacher.pt.part03",
+      "size": 18874368,
+      "sha256": "c947077e2d9818880d6ba8cd88e8a976d7a7bc75966de69925eeae7951351d24"
+    },
+    {
+      "name": "VisualPhishNet-teacher.pt.part04",
+      "size": 11685309,
+      "sha256": "6e635d729dac7c7b67635ccd85c6433e41348a95369308656e7554ab89d690c9"
+    }
+  ]
+}
