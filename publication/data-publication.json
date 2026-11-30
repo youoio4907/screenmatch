@@ -1,0 +1,20 @@
+{
+  "datasets": [
+    "mobile70_2026-11-24",
+    "mobile140_2026-11-24"
+  ],
+  "unique_original_images": 140,
+  "original_image_bytes_unchanged": true,
+  "training_validation_test_splits_unchanged": true,
+  "metadata_sanitization": {
+    "url_parameters_removed": 6,
+    "local_path_strings_replaced": 0
+  },
+  "deployed_checkpoint_hashes_verified": {
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/detector/weights/best.pt": "470ca15f616bb39fb138c7a3d6a420ba06a7b9cce20842044a826fcec1855f73",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage140/student_fp32.pt": "ee8a7bdf0555d745b9571eb0451cc9b0499496ee2fc1f69936ff606750747ed3",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage140/student_fp32_reference.npz": "638892c86a167f533ecdb1c8a1f1ea9f560501d7d9bcee4fead6c395b11fb9f1",
+    "outputs/visualphishnet_comparison_2026-11-28/visualphishnet/stage140/student_fp32.pt": "c521a09a2d19d3e82506e6ec1286546a68d54ece3974dcb90a003adf77be3f4e",
+    "outputs/visualphishnet_comparison_2026-11-28/visualphishnet/stage140/student_fp32_reference.npz": "4ea897362ff1eae56f06f714103fb576adbd2d7d95f9519648197eb67e9b807c"
+  }
+}

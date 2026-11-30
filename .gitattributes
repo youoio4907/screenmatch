@@ -1,0 +1,10 @@
+*.onnx binary
+*.pt binary
+*.npz binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.jar binary
+*.pb binary
+*.tflite binary

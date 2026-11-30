@@ -1,0 +1,27 @@
+{
+  "time_utc": "2026-11-29T11:31:28.442693+00:00",
+  "selections": {
+    "detector": {
+      "checkpoint_sha256": "470ca15f616bb39fb138c7a3d6a420ba06a7b9cce20842044a826fcec1855f73",
+      "selection": "validation detection mAP fitness from Ultralytics",
+      "tests_used_for_selection": false,
+      "time_utc": "2026-11-29T11:30:31.347208+00:00",
+      "validation_metrics": {
+        "metrics/precision(B)": 0.888418795145417,
+        "metrics/recall(B)": 0.724003438965855,
+        "metrics/mAP50(B)": 0.8992338519566241,
+        "metrics/mAP50-95(B)": 0.7434957960081723,
+        "fitness": 0.7434957960081723
+      }
+    },
+    "student": {
+      "best_epoch": 5,
+      "epochs_run": 30,
+      "threshold": 0.8574068413505554,
+      "reference_count": 24,
+      "checkpoint_sha256": "ee8a7bdf0555d745b9571eb0451cc9b0499496ee2fc1f69936ff606750747ed3",
+      "time_utc": "2026-11-29T11:31:28.439342+00:00",
+      "tests_used_for_selection": false
+    }
+  }
+}

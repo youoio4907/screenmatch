@@ -1,0 +1,47 @@
+{
+  "root": "/workspace/mobile-phishing-mobile70-20261124",
+  "output": "runs/visualphishnet_comparison_20261128_run01",
+  "data70": "datasets/mobile70_2026-11-24",
+  "data140": "datasets/mobile140_2026-11-24",
+  "weights": "visualphishnet_comparison_20261128/visualphishnet.pt",
+  "seed": 20261124,
+  "teacher_backbones_frozen": true,
+  "teacher_adapter": "512->256 normalized linear; triplet margin0.2 on 70 training split; frozen in140",
+  "student": "MobileNetV3-Small ImageNet + Linear576->256 + L2 normalization",
+  "shared_initialization_sha256": "7d6dc712302d3700dfa08821c847f8afe77dda4e08bdf69aca2fe2e5019bf839",
+  "student_augmentation_rng": "same reset seed and batch shuffle in each branch and stage",
+  "protocol": "Replay train_mobile70.py then continue_mobile140.py schedules; validation-only checkpoint and threshold selection",
+  "vp_model": "PhishingBaseline pretrained VGG16 + Conv3x3/ReLU + GlobalAveragePooling; differs from original 5x5/max-pool notebook",
+  "vp_weights_sha256": "870b8c2c281feebce6a21ae3ec4735d8bc57570e671ab45c9738426e06891bf9",
+  "crop": "top square then224; all models see same region",
+  "teacher_preprocessing": {
+    "clip": "PIL bicubic, CLIP RGB mean/std",
+    "visualphishnet": "skimage bilinear antialias, RGB[0,1] as released implementation"
+  },
+  "student_preprocessing": "unchanged PIL bicubic/ImageNet normalization and training augmentation",
+  "evaluation": "train page prototypes, cosine similarity, per-model max(validation other)+1e-6; differs from original VP raw MSE retrieval",
+  "split_sizes": {
+    "70": {
+      "train": 42,
+      "validation": 14,
+      "test": 14,
+      "test_new": 0
+    },
+    "140": {
+      "train": 88,
+      "validation": 24,
+      "test": 14,
+      "test_new": 14
+    }
+  },
+  "manifest_hashes": {
+    "70": "62ea0ac7657c324b399cb983ce528d1db7f67dbd148fbc1e9fca9244783127c5",
+    "140": "d7b93b0f4aaa9c5f1c08c2a4b542fbe2f24c59444093e014c05e1c80d0ed8d45"
+  },
+  "test_policy": "Both branches locked before decoding either test. Both test sets have been inspected in prior historical experiments.",
+  "torch": "2.1.2",
+  "torchvision": "0.16.2",
+  "python": "3.10.13 (main, Sep 11 2023, 13:44:35) [GCC 11.2.0]",
+  "gpu": "NVIDIA TITAN Xp",
+  "visible_gpu": "0"
+}

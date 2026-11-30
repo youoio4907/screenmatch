@@ -1,0 +1,50 @@
+{
+  "upper": {
+    "samples": 28,
+    "target_samples": 20,
+    "other_samples": 8,
+    "target_top1_correct_without_rejection": 20,
+    "target_correct_accepted": 11,
+    "other_false_accepts": 0,
+    "other_correct_rejected": 8,
+    "overall_correct": 19,
+    "overall_accuracy": 0.6785714285714286,
+    "no_detections": 0,
+    "target_no_detections": 0,
+    "threshold": 0.951243744922638,
+    "page_groups": 14,
+    "page_groups_all_views_correct": 9
+  },
+  "full": {
+    "samples": 28,
+    "target_samples": 20,
+    "other_samples": 8,
+    "target_top1_correct_without_rejection": 14,
+    "target_correct_accepted": 11,
+    "other_false_accepts": 0,
+    "other_correct_rejected": 8,
+    "overall_correct": 19,
+    "overall_accuracy": 0.6785714285714286,
+    "no_detections": 0,
+    "target_no_detections": 0,
+    "threshold": 0.9355593190917969,
+    "page_groups": 14,
+    "page_groups_all_views_correct": 9
+  },
+  "logo": {
+    "samples": 28,
+    "target_samples": 20,
+    "other_samples": 8,
+    "target_top1_correct_without_rejection": 16,
+    "target_correct_accepted": 15,
+    "other_false_accepts": 0,
+    "other_correct_rejected": 8,
+    "overall_correct": 23,
+    "overall_accuracy": 0.8214285714285714,
+    "no_detections": 8,
+    "target_no_detections": 4,
+    "threshold": 0.8574068413505554,
+    "page_groups": 14,
+    "page_groups_all_views_correct": 11
+  }
+}

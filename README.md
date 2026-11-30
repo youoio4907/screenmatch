@@ -1,51 +1,57 @@
-# ScreenMatch Lab
+# ScreenMatch Lab — Android code, models and datasets
 
-안드로이드 화면을 캡처해 이미지 검색과 한국어·영어 OCR로 브랜드·도메인을 비교하는 실험용 앱입니다. 이 저장소는 APK 배포용입니다.
+화면 캡처 → 이미지 검색 → 한국어·영어 OCR → 브랜드·도메인 비교를 수행하는 안드로이드 실험용 앱입니다. 공개한 **v0.8.0 APK에 대응하는 코드·모델·학습 데이터**를 제공합니다.
 
 ## 다운로드
 
-**[ScreenMatch 0.8.0 APK 다운로드](https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/ScreenMatch-0.8.0.apk)**
+- [v0.8.0 APK](https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/ScreenMatch-0.8.0.apk)
+- [전체 소스 묶음](https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/ScreenMatch-0.8.0-source.zip)
+- [모델·체크포인트 묶음](https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/ScreenMatch-0.8.0-models.zip)
+- [데이터셋·로고 주석 묶음](https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/ScreenMatch-0.8.0-datasets.zip)
+- [모든 릴리스 파일](https://github.com/youoio4907/screenmatch/releases/tag/v0.8.0)
 
-[릴리스와 설치 파일 목록](https://github.com/youoio4907/screenmatch/releases/tag/v0.8.0)
+## 공개 자료
 
-- Android 8.0(API 26) 이상, ARM64 휴대폰 또는 x86_64 에뮬레이터.
-- APK 89.66 MB (89,659,146바이트), 개발용 debug 서명.
-- 앱 ID `kr.screenmatch.lab`, 버전 `0.8.0` / 코드 `8`.
-- 모델과 검색 DB, 한국어·영어 OCR 모델을 포함합니다. 이미지 검색·OCR 분석은 기기에서 실행하며 별도 분석 서버나 API 키가 필요하지 않습니다.
+| 자료 | 위치 |
+|---|---|
+| Android 앱·테스트·Gradle 빌드 | [android-screenmatch](android-screenmatch) |
+| ONNX 모델 3개·검색 DB·기준 이미지 | [앱 assets](android-screenmatch/app/src/main/assets) |
+| 모델 설명·원본 체크포인트 위치 | [models](models) |
+| 학습·검증·테스트 이미지와 메타데이터 | [datasets](datasets) |
+| 로고 바운딩박스 주석 | [logo_annotations.json](outputs/yolo_logo_comparison_2026-11-29/package/logo_annotations.json) |
+| 학습·증류·내보내기 코드 안내 | [training](training) |
+| 소스 복원·빌드·데이터 검증 기록 | [publication](publication) |
 
-## 주요 기능
+큰 학습 체크포인트는 공개 릴리스의 전체 소스 ZIP에 포함됩니다. `tools/fetch_release_files.py`가 해시를 확인해 복원합니다. 앱 빌드에 필요한 ONNX·검색 DB·이미지는 저장소에 포함됩니다.
 
-- YOLO 로고 탐지 + 로고 검색 / VisualPhishNet에서 증류한 학생 검색 모델 선택.
-- OCR 범위: 전체 화면, 상단/하단 20%, 앱 주소창 예시, 직접 조절.
-- 수동 화면 검사, 앱 내 테스트 브라우저의 페이지 이동 후 자동 검사.
-- Chrome·삼성 인터넷 화면의 백그라운드 주기 검사와 4초 무음 결과 말풍선.
-- 모델 세션과 검색 DB를 모델별 최초 사용 후 같은 앱 프로세스에서 재사용.
+데이터는 70장 기본 묶음과 이를 포함한 140장 확장 묶음입니다. **중복을 제외한 원본 이미지는 140장**이며, 학습·검증·테스트 구분과 이미지 바이트는 보존했습니다. 웹페이지 메타데이터의 임시 세션 값은 공개본에서 정리했습니다. 웹사이트 이미지·문구·상표의 기존 권리와 구성요소별 라이선스는 그대로 유지합니다.
 
-## 설치와 사용
+## 빌드
 
-1. 위 APK를 휴대폰에 내려받아 설치합니다. 기존 0.7.0과 동일한 앱 ID·서명으로 업데이트할 수 있습니다.
-2. 홈의 **검색 방식과 OCR 범위**에서 모델과 OCR 범위를 선택합니다. 기본값은 YOLO + 전체 OCR입니다. 설정 변경은 다음 검사부터 적용됩니다.
-3. 앱 내 테스트 브라우저 또는 수동 화면 검사로 실행합니다.
-4. 외부 브라우저 검사는 **백그라운드 검사 시작**을 누르고 사용정보 접근, 다른 앱 위 표시, 시스템 화면 공유를 허용합니다.
+JDK 17 이상과 Android SDK Platform 35를 설치하고 SDK 위치를 `ANDROID_HOME` 또는 `android-screenmatch/local.properties`에 지정하세요.
 
-백그라운드 모드는 5초마다 검사 가능 여부를 확인하며 분석·말풍선 표시 중에는 해당 주기를 건너뜁니다. Chrome·삼성 인터넷이 화면 앞에 있을 때만 검사하고 다른 앱에서는 대기합니다. 화면을 끄거나 잠그면 종료되므로 다시 시작해야 합니다.
-
-**앱 주소창 예시**의 좌표는 앱 내 테스트 브라우저 기준입니다. 실제 주소창 위치에 맞게 OCR 범위를 조절해야 합니다. 주소가 범위 밖에 있어도 자동으로 전체 화면 OCR을 재시도하지 않습니다.
-
-## 결과와 검증 범위
-
-결과는 **의심 / 등록 도메인 일치 / 판단 보류**로 표시합니다. OCR로 읽은 주소와 등록 도메인을 비교하는 연구용 프로토타입이며, 도메인 일치가 사이트의 안전성을 보장하지 않습니다.
-
-0.8.0 빌드 기록상 JVM 테스트 26개와 Android 테스트 15개가 통과했고, APK v2 서명 및 16KB ZIP 정렬을 확인했습니다. Android API 35 x86_64 에뮬레이터에서 검증했으며 실물 휴대폰과 삼성 인터넷 실앱은 미검증입니다.
-
-웹페이지 로딩에는 인터넷을 사용합니다. ML Kit SDK의 진단 데이터 처리에는 [Google의 데이터 공개 안내](https://developers.google.com/ml-kit/android-data-disclosure)가 적용됩니다.
-
-## 무결성과 외부 구성요소
-
-APK SHA-256:
-
-```text
-fcfde96db5d1c511a481920846c26a05584b474020fc247c5193a9f11529ed5c
+```bash
+git clone https://github.com/youoio4907/screenmatch.git
+cd screenmatch
+python3 tools/fetch_release_files.py  # 학습 체크포인트 복원 (앱 빌드만 할 때는 생략 가능)
+python3 tools/verify_publication.py
+cd android-screenmatch
+./gradlew assembleDebug testDebugUnitTest
 ```
 
-릴리스에 `SHA256SUMS.txt`, `INSTALL.txt`와 APK에 포함된 외부 구성요소 고지·라이선스 사본을 첨부했습니다. [NOTICE.txt](NOTICE.txt)를 참고하세요.
+APK는 `android-screenmatch/app/build/outputs/apk/debug/app-debug.apk`에 생성됩니다. ONNX 모델·검색 DB·OCR 의존성이 포함되며 분석 서버나 API 키가 필요하지 않습니다. 최초 Gradle 빌드에는 의존성 다운로드가 필요합니다. 직접 빌드한 앱은 본인 환경의 debug 키로 서명되므로 배포 APK와 서명이 다를 수 있습니다. 서명키는 저장소에 포함하지 않습니다.
+
+## 앱 기능
+
+- YOLO 로고 탐지 + 로고 검색 / VisualPhishNet 증류 학생 모델 선택.
+- OCR 범위: 전체, 상·하단, 주소창 예시, 직접 조절. 설정 변경은 다음 검사부터 적용.
+- 수동 검사, 앱 내 브라우저 페이지 이동 후 자동 검사, Chrome·삼성 인터넷의 백그라운드 주기 검사.
+- 4초 무음 결과 말풍선. 모델 세션·DB는 같은 앱 프로세스에서 재사용.
+
+Android 8.0(API 26) 이상, ARM64 / x86_64. APK는 개발용 서명이며 기존 0.7.0과 같은 앱 ID·서명입니다. 외부 브라우저 검사는 사용정보 접근·다른 앱 위 표시·화면 공유 동의가 필요합니다. 5초마다 검사 가능 여부를 확인하고 분석·말풍선 표시 중이면 건너뜁니다. 화면을 끄거나 잠그면 다시 시작해야 합니다.
+
+## 검증과 범위
+
+공개용 소스를 다시 빌드하고 JVM 테스트 26개를 통과했습니다. 공개 APK의 모델·DB·리소스를 비교했고, 앱 DEX의 디코딩된 코드도 일치했습니다. 재빌드 DEX의 클래스별 체크섬 메타데이터 차이는 [검증 기록](publication/build-verification.json)에 남겼습니다. 기존 v0.8.0 검증 기록은 Android 테스트 15개 통과를 포함합니다. 이번 공개 작업에서 모델을 재학습하거나 APK를 교체하지 않았습니다.
+
+데이터는 공개 정상 웹사이트의 브랜드 식별용 화면이며 실제 피싱 데이터가 아닙니다. ‘등록 도메인 일치’가 사이트 안전성을 보장하지 않습니다. 실물 휴대폰·삼성 인터넷 실앱은 미검증입니다. 상세 사용법은 [앱 설명](android-screenmatch/README.md), 데이터 한계는 [데이터 설명](datasets/README.md), 외부 구성요소 고지는 [NOTICE.txt](NOTICE.txt)를 참고하세요.

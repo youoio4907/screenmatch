@@ -1,0 +1,29 @@
+{
+  "published_apk_sha256": "fcfde96db5d1c511a481920846c26a05584b474020fc247c5193a9f11529ed5c",
+  "compared_entries": 486,
+  "missing": [],
+  "changed": [
+    "classes3.dex"
+  ],
+  "added": [],
+  "android_payload_identical": false,
+  "jvm_tests": {
+    "tests": 26,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "classes3_dexdump_identical": true,
+  "classes3_string_table_identical": false,
+  "verification": "Build + 26 JVM tests; resources/assets/classes1-2 byte-identical; classes3 decoded content identical; original APK retained unchanged.",
+  "classes3_difference": "D8 per-class checksum metadata only; decoded classes/methods/bytecode/debug positions and all other strings match",
+  "checksum_metadata_changed_classes": [
+    "Lkr/screenmatch/lab/DomainRules$$ExternalSyntheticBackport2;",
+    "Lkr/screenmatch/lab/DomainRules$$ExternalSyntheticBackport3;",
+    "Lkr/screenmatch/lab/DomainRules$$ExternalSyntheticBackport0;",
+    "Lkr/screenmatch/lab/DomainRules$$ExternalSyntheticBackport1;"
+  ],
+  "all_other_apk_payload_entries_byte_identical": true,
+  "python_syntax_checked": 22,
+  "credential_pattern_scan_findings": 0
+}

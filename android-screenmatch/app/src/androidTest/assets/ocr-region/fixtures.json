@@ -1,0 +1,57 @@
+[
+  {
+    "id": "naver",
+    "asset": "ocr-region/naver.png",
+    "expected_host": "naver-demo.test",
+    "source": "android-screenmatch/validation/v03-mock-sites/naver.png",
+    "sha256": "e3f2521545d99948318f0bb9dd580475a5c5bce7d6532a3cc16f739bff3cc822",
+    "width": 1080,
+    "height": 2400,
+    "address_location": "top toolbar, about y=300..334 pixels",
+    "synthetic_content": true
+  },
+  {
+    "id": "gov24",
+    "asset": "ocr-region/gov24.png",
+    "expected_host": "gov24-demo.test",
+    "source": "android-screenmatch/validation/v03-mock-sites/gov24.png",
+    "sha256": "593f2019ff974497b1c1c66d3da0ba624db715cc3117f3c9da9abbf5bb0006b7",
+    "width": 1080,
+    "height": 2400,
+    "address_location": "top toolbar, about y=300..334 pixels",
+    "synthetic_content": true
+  },
+  {
+    "id": "nhis",
+    "asset": "ocr-region/nhis.png",
+    "expected_host": "nhis-demo.test",
+    "source": "android-screenmatch/validation/v03-mock-sites/nhis.png",
+    "sha256": "6a1ddca1e21d320ad8568a2e78bf89ee60f8954cb9ad628be861f4ed79fb8117",
+    "width": 1080,
+    "height": 2400,
+    "address_location": "top toolbar, about y=300..334 pixels",
+    "synthetic_content": true
+  },
+  {
+    "id": "police",
+    "asset": "ocr-region/police.png",
+    "expected_host": "police-demo.test",
+    "source": "android-screenmatch/validation/v03-mock-sites/police.png",
+    "sha256": "b55a563a8a0e8024f839b08f3d9c6c7f11875d3e75223570b832a0e52af95464",
+    "width": 1080,
+    "height": 2400,
+    "address_location": "top toolbar, about y=300..334 pixels",
+    "synthetic_content": true
+  },
+  {
+    "id": "cjlogistics",
+    "asset": "ocr-region/cjlogistics.png",
+    "expected_host": "cj-demo.test",
+    "source": "android-screenmatch/validation/v03-mock-sites/cjlogistics.png",
+    "sha256": "62faafe0e4290052bd62a02b4cbbb5ab419b8e604fbccf1ede086e804af7fc61",
+    "width": 1080,
+    "height": 2400,
+    "address_location": "top toolbar, about y=300..334 pixels",
+    "synthetic_content": true
+  }
+]

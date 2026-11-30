@@ -1,0 +1,20 @@
+{
+  "archive_url": "https://github.com/youoio4907/screenmatch/releases/download/v0.8.0/ScreenMatch-0.8.0-source.zip",
+  "archive_sha256": "1264703d64a7bb082b87cd8a27cb1b8c2300a071b0a034504ad03defa513c19e",
+  "archive_prefix": "screenmatch/",
+  "files": {
+    "outputs/visualphishnet_comparison_2026-11-28/shared_initialization.pt": "7d6dc712302d3700dfa08821c847f8afe77dda4e08bdf69aca2fe2e5019bf839",
+    "outputs/visualphishnet_comparison_2026-11-28/visualphishnet/stage140/student_fp32.pt": "c521a09a2d19d3e82506e6ec1286546a68d54ece3974dcb90a003adf77be3f4e",
+    "outputs/yolo_logo_comparison_2026-11-29/package/baselines/full/student_fp32.pt": "fecb3d9e0847f7c4af24793596d7dfc3a4a310433b6df0521f12241229101671",
+    "outputs/yolo_logo_comparison_2026-11-29/package/baselines/full/student_fp32_reference.npz": "f8d1ddad869d1663c61aa7dcd21134b76dae5eef7859310443e86fd505bf6f8d",
+    "outputs/yolo_logo_comparison_2026-11-29/package/baselines/upper/student_fp32.pt": "618037b32936614da933d1a90788c3d849bd6eadb6dac4d1148908eb2adb6722",
+    "outputs/yolo_logo_comparison_2026-11-29/package/baselines/upper/student_fp32_reference.npz": "e6c2057e3ede999d9d5b752bf6a1f0373bdfb9f637a282f800f1a6ebbd53a344",
+    "outputs/yolo_logo_comparison_2026-11-29/package/shared_initialization.pt": "7d6dc712302d3700dfa08821c847f8afe77dda4e08bdf69aca2fe2e5019bf839",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/detector/weights/best.pt": "470ca15f616bb39fb138c7a3d6a420ba06a7b9cce20842044a826fcec1855f73",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage140/student_fp32.pt": "ee8a7bdf0555d745b9571eb0451cc9b0499496ee2fc1f69936ff606750747ed3",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage140/student_fp32_reference.npz": "638892c86a167f533ecdb1c8a1f1ea9f560501d7d9bcee4fead6c395b11fb9f1",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage70/student_fp32.pt": "b4bcf2184e4f8181c9382d82c60a9917123e1478cc35a140300cfc85db0c0263",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/logo/stage70/student_fp32_reference.npz": "3c5c7f9549e54c5c0134fdb508d3b7be47df3c13d73b8304b08408acfe3297ed",
+    "outputs/yolo_logo_comparison_2026-11-29/results_20261129_112704/teacher_head.pt": "6aa8f8d8512230f5b438c877591f824f5bae0423784fb4352dfa59afcb53e2bf"
+  }
+}

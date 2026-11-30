@@ -1,0 +1,99 @@
+{
+  "name": "mobile70_2026-11-24",
+  "purpose": "5-brand mobile-web visual recognition demonstration",
+  "collection_date_kst": "2026-11-24",
+  "images": 70,
+  "page_groups": 35,
+  "split_counts": {
+    "validation": 14,
+    "train": 42,
+    "test": 14
+  },
+  "page_group_split_counts": {
+    "validation": 7,
+    "train": 21,
+    "test": 7
+  },
+  "brand_split_counts": {
+    "naver": {
+      "train": 6,
+      "validation": 2,
+      "test": 2
+    },
+    "police": {
+      "train": 6,
+      "validation": 2,
+      "test": 2
+    },
+    "nhis": {
+      "train": 6,
+      "validation": 2,
+      "test": 2
+    },
+    "gov24": {
+      "train": 6,
+      "validation": 2,
+      "test": 2
+    },
+    "cjlogistics": {
+      "train": 6,
+      "validation": 2,
+      "test": 2
+    },
+    "other": {
+      "train": 12,
+      "validation": 4,
+      "test": 4
+    }
+  },
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      412,
+      915
+    ]
+  ],
+  "device_scale_factor": 1,
+  "capture_methods": {
+    "chromium_mobile_emulation": 58,
+    "chrome_cua_mobile_emulation": 12
+  },
+  "image_formats": {
+    "PNG": 58,
+    "JPEG": 12
+  },
+  "physical_device": false,
+  "browser_address_bar_included": false,
+  "phishing_examples": 0,
+  "synthetic_images": 0,
+  "augmented_images": 0,
+  "labels": {
+    "naver": "네이버",
+    "police": "경찰청 ECRM",
+    "nhis": "국민건강보험공단",
+    "gov24": "정부24",
+    "cjlogistics": "CJ대한통운",
+    "other": "일반 정상 사이트"
+  },
+  "no_logo_gov24_images": 8,
+  "checks": {
+    "all_images_decode": true,
+    "dimensions_match": true,
+    "byte_duplicate_count": 0,
+    "capture_groups_crossing_splits": 0,
+    "canonical_urls_crossing_splits": 0,
+    "all_70_visually_reviewed": true
+  },
+  "limits": [
+    "35 page groups, not 70 independent pages",
+    "mobile browser emulation, not physical-phone screenshots",
+    "no address bar / browser toolbar / OS status bar",
+    "same-site templates can recur across splits",
+    "all five target brands occur in training; no held-out-brand evaluation",
+    "not a phishing detection accuracy benchmark",
+    "source host list is provenance, not an exhaustive security allowlist"
+  ]
+}

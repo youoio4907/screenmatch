@@ -1,0 +1,36 @@
+{
+  "70": {
+    "train": {
+      "cjlogistics": 6,
+      "gov24": 2,
+      "naver": 6,
+      "nhis": 6,
+      "other": 12,
+      "police": 6
+    },
+    "validation": {
+      "cjlogistics": 2,
+      "naver": 2,
+      "nhis": 2,
+      "other": 4,
+      "police": 2
+    }
+  },
+  "140": {
+    "train": {
+      "cjlogistics": 12,
+      "gov24": 2,
+      "naver": 10,
+      "nhis": 12,
+      "other": 28,
+      "police": 12
+    },
+    "validation": {
+      "cjlogistics": 2,
+      "naver": 2,
+      "nhis": 2,
+      "other": 14,
+      "police": 2
+    }
+  }
+}

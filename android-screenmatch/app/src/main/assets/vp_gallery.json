@@ -1,0 +1,302 @@
+[
+  {
+    "id": "cj_reservation",
+    "brand_id": "cjlogistics",
+    "brand_name": "CJ대한통운",
+    "label": 4,
+    "page_type": "택배예약",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/reservation-general",
+    "thumbnail": "vp_gallery/cj_reservation.png",
+    "source_split": "train"
+  },
+  {
+    "id": "cj_return",
+    "brand_id": "cjlogistics",
+    "brand_name": "CJ대한통운",
+    "label": 4,
+    "page_type": "반품예약",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/reservation-return",
+    "thumbnail": "vp_gallery/cj_return.png",
+    "source_split": "train"
+  },
+  {
+    "id": "cj_tracking",
+    "brand_id": "cjlogistics",
+    "brand_name": "CJ대한통운",
+    "label": 4,
+    "page_type": "배송조회",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/tracking",
+    "thumbnail": "vp_gallery/cj_tracking.png",
+    "source_split": "train"
+  },
+  {
+    "id": "gov24_benefits",
+    "brand_id": "gov24",
+    "brand_name": "정부24",
+    "label": 3,
+    "page_type": "혜택알리미 안내",
+    "url": "https://plus.gov.kr/portal/benefitV2",
+    "thumbnail": "vp_gallery/gov24_benefits.png",
+    "source_split": "train"
+  },
+  {
+    "id": "gov24_home",
+    "brand_id": "gov24",
+    "brand_name": "정부24",
+    "label": 3,
+    "page_type": "모바일 메인",
+    "url": "https://plus.gov.kr/",
+    "thumbnail": "vp_gallery/gov24_home.png",
+    "source_split": "train"
+  },
+  {
+    "id": "gov24_land_register",
+    "brand_id": "gov24",
+    "brand_name": "정부24",
+    "label": 3,
+    "page_type": "토지대장 민원 안내",
+    "url": "https://plus.gov.kr/search/searchdtl?srvcId=13100000026&typeSn=01",
+    "thumbnail": "vp_gallery/gov24_land_register.png",
+    "source_split": "train"
+  },
+  {
+    "id": "naver_find_id",
+    "brand_id": "naver",
+    "brand_name": "네이버",
+    "label": 0,
+    "page_type": "아이디 찾기",
+    "url": "https://nid.naver.com/user2/api/route?m=routeIdInquiry&lang=ko_KR",
+    "thumbnail": "vp_gallery/naver_find_id.png",
+    "source_split": "train"
+  },
+  {
+    "id": "naver_find_pw",
+    "brand_id": "naver",
+    "brand_name": "네이버",
+    "label": 0,
+    "page_type": "비밀번호 찾기",
+    "url": "https://nid.naver.com/user2/api/route?m=routePwInquiry&lang=ko_KR",
+    "thumbnail": "vp_gallery/naver_find_pw.png",
+    "source_split": "train"
+  },
+  {
+    "id": "naver_login",
+    "brand_id": "naver",
+    "brand_name": "네이버",
+    "label": 0,
+    "page_type": "로그인",
+    "url": "https://nid.naver.com/nidlogin.login",
+    "thumbnail": "vp_gallery/naver_login.png",
+    "source_split": "train"
+  },
+  {
+    "id": "nhis_checkup",
+    "brand_id": "nhis",
+    "brand_name": "국민건강보험공단",
+    "label": 2,
+    "page_type": "건강검진 실시안내",
+    "url": "https://www.nhis.or.kr/nhis/healthin/wbhaca04500m01.do",
+    "thumbnail": "vp_gallery/nhis_checkup.png",
+    "source_split": "train"
+  },
+  {
+    "id": "nhis_home",
+    "brand_id": "nhis",
+    "brand_name": "국민건강보험공단",
+    "label": 2,
+    "page_type": "메인",
+    "url": "https://www.nhis.or.kr/nhis/index.do",
+    "thumbnail": "vp_gallery/nhis_home.png",
+    "source_split": "train"
+  },
+  {
+    "id": "nhis_login",
+    "brand_id": "nhis",
+    "brand_name": "국민건강보험공단",
+    "label": 2,
+    "page_type": "모바일 로그인 및 앱 이용 안내",
+    "url": "https://www.nhis.or.kr/nhis/etc/personalLoginPage.do",
+    "thumbnail": "vp_gallery/nhis_login.png",
+    "source_split": "train"
+  },
+  {
+    "id": "police_home",
+    "brand_id": "police",
+    "brand_name": "경찰청",
+    "label": 1,
+    "page_type": "ECRM 메인",
+    "url": "https://ecrm.police.go.kr/minwon/main",
+    "thumbnail": "vp_gallery/police_home.png",
+    "source_split": "train"
+  },
+  {
+    "id": "police_process",
+    "brand_id": "police",
+    "brand_name": "경찰청",
+    "label": 1,
+    "page_type": "사건처리 절차",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/process",
+    "thumbnail": "vp_gallery/police_process.png",
+    "source_split": "train"
+  },
+  {
+    "id": "police_report_guide",
+    "brand_id": "police",
+    "brand_name": "경찰청",
+    "label": 1,
+    "page_type": "사이버범죄 신고 개인정보 취급 동의 초기 화면",
+    "url": "https://ecrm.police.go.kr/minwon/crs/consul_step1?rp=c",
+    "thumbnail": "vp_gallery/police_report_guide.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_cj_contacts",
+    "brand_id": "cjlogistics",
+    "brand_name": "CJ대한통운",
+    "label": 4,
+    "page_type": "고객지원",
+    "url": "https://www.cjlogistics.com/ko/support/contacts",
+    "thumbnail": "vp_gallery/v2_cj_contacts.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_cj_privacy",
+    "brand_id": "cjlogistics",
+    "brand_name": "CJ대한통운",
+    "label": 4,
+    "page_type": "개인정보처리방침",
+    "url": "https://www.cjlogistics.com/ko/page/agreement/privacy-one",
+    "thumbnail": "vp_gallery/v2_cj_privacy.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_cj_terms",
+    "brand_id": "cjlogistics",
+    "brand_name": "CJ대한통운",
+    "label": 4,
+    "page_type": "택배 이용약관",
+    "url": "https://www.cjlogistics.com/ko/agreement/condition-parcel",
+    "thumbnail": "vp_gallery/v2_cj_terms.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_gov24_notice",
+    "brand_id": "gov24",
+    "brand_name": "정부24",
+    "label": 3,
+    "page_type": "공지사항",
+    "url": "https://plus.gov.kr/portal/ntcmttr",
+    "thumbnail": "vp_gallery/v2_gov24_notice.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_gov24_privacy",
+    "brand_id": "gov24",
+    "brand_name": "정부24",
+    "label": 3,
+    "page_type": "개인정보처리방침",
+    "url": "https://plus.gov.kr/portal/scrtycntr/prvc",
+    "thumbnail": "vp_gallery/v2_gov24_privacy.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_gov24_terms",
+    "brand_id": "gov24",
+    "brand_name": "정부24",
+    "label": 3,
+    "page_type": "이용약관",
+    "url": "https://plus.gov.kr/portal/scrtycntr/utztntrms",
+    "thumbnail": "vp_gallery/v2_gov24_terms.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_naver_privacy",
+    "brand_id": "naver",
+    "brand_name": "네이버",
+    "label": 0,
+    "page_type": "개인정보 처리방침",
+    "url": "https://privacy.naver.com/policy/principle/privacy-policy",
+    "thumbnail": "vp_gallery/v2_naver_privacy.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_naver_security",
+    "brand_id": "naver",
+    "brand_name": "네이버",
+    "label": 0,
+    "page_type": "계정 보호 기능 안내",
+    "url": "https://privacy.naver.com/service/naver/account-security-features",
+    "thumbnail": "vp_gallery/v2_naver_security.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_naver_terms",
+    "brand_id": "naver",
+    "brand_name": "네이버",
+    "label": 0,
+    "page_type": "네이버 이용약관",
+    "url": "https://policy.naver.com/policy-mobile/term.html?type=1",
+    "thumbnail": "vp_gallery/v2_naver_terms.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_nhis_calculator",
+    "brand_id": "nhis",
+    "brand_name": "국민건강보험공단",
+    "label": 2,
+    "page_type": "보험료 모의계산",
+    "url": "https://www.nhis.or.kr/nhis/minwon/initCtrbCalcView.do",
+    "thumbnail": "vp_gallery/v2_nhis_calculator.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_nhis_privacy",
+    "brand_id": "nhis",
+    "brand_name": "국민건강보험공단",
+    "label": 2,
+    "page_type": "개인정보처리방침",
+    "url": "https://www.nhis.or.kr/nhis/etc/privacy_policy.do",
+    "thumbnail": "vp_gallery/v2_nhis_privacy.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_nhis_terms",
+    "brand_id": "nhis",
+    "brand_name": "국민건강보험공단",
+    "label": 2,
+    "page_type": "이용약관",
+    "url": "https://www.nhis.or.kr/nhis/etc/wbhaze01900m01.do",
+    "thumbnail": "vp_gallery/v2_nhis_terms.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_police_notice",
+    "brand_id": "police",
+    "brand_name": "경찰청",
+    "label": 1,
+    "page_type": "공지사항 목록",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/notice",
+    "thumbnail": "vp_gallery/v2_police_notice.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_police_sns",
+    "brand_id": "police",
+    "brand_name": "경찰청",
+    "label": 1,
+    "page_type": "해외 SNS 권리침해 안내",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/sns",
+    "thumbnail": "vp_gallery/v2_police_sns.png",
+    "source_split": "train"
+  },
+  {
+    "id": "v2_police_victim",
+    "brand_id": "police",
+    "brand_name": "경찰청",
+    "label": 1,
+    "page_type": "피해자 구제 제도",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/vichelp",
+    "thumbnail": "vp_gallery/v2_police_victim.png",
+    "source_split": "train"
+  }
+]

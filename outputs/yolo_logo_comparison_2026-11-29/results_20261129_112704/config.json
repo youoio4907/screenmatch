@@ -1,0 +1,56 @@
+{
+  "seed": 20261124,
+  "device": "cuda:0",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "ultralytics": "8.4.220",
+  "open_clip": "4.2.2",
+  "cpu_model_training": false,
+  "cpu_model_inference": false,
+  "detector": "YOLO11n COCO pretrained -> one primary identity_logo class",
+  "detector_train": {
+    "epochs": 80,
+    "patience": 20,
+    "imgsz": 640,
+    "batch": 8,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "amp": false
+  },
+  "detector_inference": {
+    "imgsz": 640,
+    "conf": 0.25,
+    "iou": 0.5,
+    "max_det": 5,
+    "device": 0,
+    "half": false,
+    "rect": false,
+    "verbose": false
+  },
+  "logo_crop_padding_fraction": 0.05,
+  "teacher": "frozen OpenAI CLIP ViT-B/32 + separately trained 512->256 head",
+  "student": "MobileNetV3-Small + Linear576->256 + L2; shared prior initialization",
+  "retrieval_train": "same prior 70->140 schedule, optimizers, cosine loss, BN freezing, augmentations; only visible annotated training logos",
+  "student_selection": "real YOLO validation detections; max correct target accepts, then Top1, then GT-crop distillation loss",
+  "threshold": "max validation-other score across all detections + 1e-6; 1.0 if every validation-other frame has no detections",
+  "reference": "normalized per-page prototype from GT primary-logo crops of training targets only",
+  "baseline_policy": "reuse prior saved upper/full checkpoints and thresholds; re-evaluate on same GPU",
+  "test_policy": "no test pixels until detector+student selections locked; prior experiment tests already known",
+  "shared_initialization_sha256": "7d6dc712302d3700dfa08821c847f8afe77dda4e08bdf69aca2fe2e5019bf839",
+  "annotation_sha256": "33b4a44afe15834be22923cc9b336cf904b198f5f22b10a90a9e50b57b665832",
+  "annotation_counts": {
+    "train": {
+      "frames": 88,
+      "logo_frames": 76
+    },
+    "validation": {
+      "frames": 24,
+      "logo_frames": 22
+    }
+  },
+  "manifest_hashes": {
+    "70": "62ea0ac7657c324b399cb983ce528d1db7f67dbd148fbc1e9fca9244783127c5",
+    "140": "d7b93b0f4aaa9c5f1c08c2a4b542fbe2f24c59444093e014c05e1c80d0ed8d45"
+  }
+}

@@ -1,0 +1,31 @@
+<resources>
+    <item name="search_model_button" type="id" />
+    <item name="ocr_region_button" type="id" />
+    <item name="threshold_seek" type="id" />
+    <item name="threshold_label" type="id" />
+    <item name="ocr_preset" type="id" />
+    <item name="ocr_region_preview" type="id" />
+    <item name="ocr_region_summary" type="id" />
+    <item name="ocr_left" type="id" />
+    <item name="ocr_top" type="id" />
+    <item name="ocr_right" type="id" />
+    <item name="ocr_bottom" type="id" />
+    <item name="browser_view" type="id" />
+    <item name="browser_mode" type="id" />
+    <item name="browser_address" type="id" />
+    <item name="browser_capture" type="id" />
+    <item name="browser_mock_sites" type="id" />
+    <item name="browser_toolbar" type="id" />
+    <item name="browser_collapse" type="id" />
+    <item name="browser_expand" type="id" />
+    <item name="browser_compact_controls" type="id" />
+    <item name="browser_compact_capture" type="id" />
+    <item name="main_mode" type="id" />
+    <item name="open_browser" type="id" />
+    <item name="background_start" type="id" />
+    <item name="background_status" type="id" />
+    <item name="popup_permission" type="id" />
+    <item name="result_popup" type="id" />
+    <item name="result_popup_open" type="id" />
+    <item name="result_popup_close" type="id" />
+</resources>

@@ -1,0 +1,31 @@
+{
+  "version": "0.8.0",
+  "apk_sha256": "fcfde96db5d1c511a481920846c26a05584b474020fc247c5193a9f11529ed5c",
+  "restored_from_v09_baseline": [
+    "README.md",
+    "app/build.gradle",
+    "app/src/main/java/kr/screenmatch/lab/MockSites.java",
+    "app/src/main/java/kr/screenmatch/lab/BrowserActivity.java",
+    "app/src/main/res/values/ids.xml"
+  ],
+  "excluded_v09_additions": [
+    "app/src/main/assets/mock_sites/cloaking-user.html",
+    "app/src/main/assets/mock_sites/cloaking-collector.html",
+    "app/src/androidTest/java/kr/screenmatch/lab/CloakingDemoTest.java",
+    "tools/cloaking_demo_server.py",
+    "tools/test_cloaking_demo_server.py",
+    "VALIDATION-v0.9.md"
+  ],
+  "apk_asset_count": 105,
+  "all_apk_assets_byte_identical": true,
+  "distribution_changes": [
+    "portable build-local.sh",
+    "local toolchain path replaced in README",
+    "build/cache/local.properties/signing keys excluded",
+    "ML Kit assets are supplied by declared Gradle dependencies, not vendored in app/src"
+  ],
+  "project_asset_count": 75,
+  "dependency_asset_count": 30,
+  "large_training_checkpoint_distribution": "Release source ZIP; verified restoration through tools/fetch_release_files.py",
+  "large_checkpoint_files": 13
+}

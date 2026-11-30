@@ -1,0 +1,73 @@
+{
+  "images": 140,
+  "page_groups": 70,
+  "added_images": 70,
+  "added_page_groups": 35,
+  "split_images": {
+    "validation": 24,
+    "train": 88,
+    "test": 14,
+    "test_new": 14
+  },
+  "split_page_groups": {
+    "validation": 12,
+    "train": 44,
+    "test": 7,
+    "test_new": 7
+  },
+  "brands": {
+    "cjlogistics": 18,
+    "gov24": 18,
+    "naver": 18,
+    "nhis": 18,
+    "other": 50,
+    "police": 18
+  },
+  "split_brands": {
+    "validation": {
+      "cjlogistics": 2,
+      "gov24": 2,
+      "naver": 2,
+      "nhis": 2,
+      "other": 14,
+      "police": 2
+    },
+    "train": {
+      "cjlogistics": 12,
+      "gov24": 12,
+      "naver": 12,
+      "nhis": 12,
+      "other": 28,
+      "police": 12
+    },
+    "test": {
+      "cjlogistics": 2,
+      "gov24": 2,
+      "naver": 2,
+      "nhis": 2,
+      "other": 4,
+      "police": 2
+    },
+    "test_new": {
+      "cjlogistics": 2,
+      "gov24": 2,
+      "naver": 2,
+      "nhis": 2,
+      "other": 4,
+      "police": 2
+    }
+  },
+  "original_records_and_hashes_unchanged": true,
+  "exact_duplicate_images": 0,
+  "cross_split_page_group_overlap": 0,
+  "cross_split_source_url_overlap": 0,
+  "physical_phone": false,
+  "browser_chrome_included": false,
+  "fresh_test_role": "Final evaluation only after checkpoint and threshold locked",
+  "old_test_role": "Regression set; results previously inspected",
+  "limits": [
+    "Two widths of a page are correlated, not independent samples.",
+    "Templates can be shared across splits; this is not unseen-brand evaluation.",
+    "Only genuine sites; no phishing detection or URL OCR performance measured."
+  ]
+}

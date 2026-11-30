@@ -1,0 +1,13 @@
+{
+  "checkpoint_sha256": "470ca15f616bb39fb138c7a3d6a420ba06a7b9cce20842044a826fcec1855f73",
+  "selection": "validation detection mAP fitness from Ultralytics",
+  "tests_used_for_selection": false,
+  "time_utc": "2026-11-29T11:30:31.347208+00:00",
+  "validation_metrics": {
+    "metrics/precision(B)": 0.888418795145417,
+    "metrics/recall(B)": 0.724003438965855,
+    "metrics/mAP50(B)": 0.8992338519566241,
+    "metrics/mAP50-95(B)": 0.7434957960081723,
+    "fitness": 0.7434957960081723
+  }
+}

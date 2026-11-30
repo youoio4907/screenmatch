@@ -1,0 +1,29 @@
+{
+  "detector": "YOLO11n identity_logo",
+  "detector_input": 640,
+  "detector_confidence": 0.25,
+  "nms_iou": 0.5,
+  "max_detections": 5,
+  "crop_padding": 0.05,
+  "student": "CLIP-distilled MobileNetV3-Small",
+  "embedding_dimension": 256,
+  "references": 24,
+  "brands": [
+    "naver",
+    "police",
+    "nhis",
+    "gov24",
+    "cjlogistics"
+  ],
+  "threshold": 0.8574068413505554,
+  "detector_onnx_sha256": "ad31a745c5af9003b0efd111302f2059c31b7a9f428380063e325e2be5f43d7b",
+  "student_onnx_sha256": "ce7c7b3babb2c71932ba0d01929ab5138db0040e6c79b954d43c969390997fdf",
+  "detector_checkpoint_sha256": "470ca15f616bb39fb138c7a3d6a420ba06a7b9cce20842044a826fcec1855f73",
+  "student_checkpoint_sha256": "ee8a7bdf0555d745b9571eb0451cc9b0499496ee2fc1f69936ff606750747ed3",
+  "reference_source_sha256": "638892c86a167f533ecdb1c8a1f1ea9f560501d7d9bcee4fead6c395b11fb9f1",
+  "preprocessing": "YOLO centered 640 letterbox, bilinear RGB/255; padded crops Pillow-compatible bicubic 224 + ImageNet normalization",
+  "retrieval": "max cosine over detected logos and training prototypes, one best match per brand",
+  "onnx_export": "FP32 opset17, static batch1, raw detections; NMS on Android",
+  "retraining": false,
+  "test_references": false
+}

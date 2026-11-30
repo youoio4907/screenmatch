@@ -1,0 +1,282 @@
+[
+  {
+    "source_id": "cj_confirmation",
+    "brand_id": "cjlogistics",
+    "split": "validation",
+    "page_type": "예약확인 및 취소",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/reservation-confirm",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "cj_reservation",
+    "brand_id": "cjlogistics",
+    "split": "train",
+    "page_type": "택배예약",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/reservation-general",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "cj_return",
+    "brand_id": "cjlogistics",
+    "split": "train",
+    "page_type": "반품예약",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/reservation-return",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "cj_service_guide",
+    "brand_id": "cjlogistics",
+    "split": "test",
+    "page_type": "오네 국내배송 서비스 소개",
+    "url": "https://www.cjlogistics.com/ko/support/guide/parcel",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "cj_tracking",
+    "brand_id": "cjlogistics",
+    "split": "train",
+    "page_type": "배송조회",
+    "url": "https://www.cjlogistics.com/ko/tool/parcel/tracking",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "gov24_benefits",
+    "brand_id": "gov24",
+    "split": "train",
+    "page_type": "혜택알리미 안내",
+    "url": "https://plus.gov.kr/portal/benefitV2",
+    "capture_driver": "chrome_cua"
+  },
+  {
+    "source_id": "gov24_home",
+    "brand_id": "gov24",
+    "split": "train",
+    "page_type": "모바일 메인",
+    "url": "https://plus.gov.kr/",
+    "capture_driver": "chrome_cua"
+  },
+  {
+    "source_id": "gov24_land_register",
+    "brand_id": "gov24",
+    "split": "train",
+    "page_type": "토지대장 민원 안내",
+    "url": "https://plus.gov.kr/search/searchdtl?srvcId=13100000026&typeSn=01",
+    "capture_driver": "chrome_cua"
+  },
+  {
+    "source_id": "gov24_life_guide",
+    "brand_id": "gov24",
+    "split": "test",
+    "page_type": "생활·가족가이드",
+    "url": "https://plus.gov.kr/portal/lgd",
+    "capture_driver": "chrome_cua"
+  },
+  {
+    "source_id": "gov24_signup",
+    "brand_id": "gov24",
+    "split": "validation",
+    "page_type": "회원가입 약관동의 초기 화면",
+    "url": "https://plus.gov.kr/member/signUpAgree",
+    "capture_driver": "chrome_cua"
+  },
+  {
+    "source_id": "naver_account_help",
+    "brand_id": "naver",
+    "split": "test",
+    "page_type": "회원정보 고객센터",
+    "url": "https://help.naver.com/service/5640/category/bookmark?lang=ko",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "naver_find_id",
+    "brand_id": "naver",
+    "split": "train",
+    "page_type": "아이디 찾기",
+    "url": "https://nid.naver.com/user2/api/route?m=routeIdInquiry&lang=ko_KR",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "naver_find_pw",
+    "brand_id": "naver",
+    "split": "train",
+    "page_type": "비밀번호 찾기",
+    "url": "https://nid.naver.com/user2/api/route?m=routePwInquiry&lang=ko_KR",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "naver_login",
+    "brand_id": "naver",
+    "split": "train",
+    "page_type": "로그인",
+    "url": "https://nid.naver.com/nidlogin.login",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "naver_signup",
+    "brand_id": "naver",
+    "split": "validation",
+    "page_type": "회원가입 진입",
+    "url": "https://nid.naver.com/account/signup?lang=ko_KR&realname=N&rurl=https%3A%2F%2Fwww.naver.com",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "nhis_branch",
+    "brand_id": "nhis",
+    "split": "test",
+    "page_type": "지사찾기",
+    "url": "https://www.nhis.or.kr/nhis/about/retrieveBranchList.do",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "nhis_checkup",
+    "brand_id": "nhis",
+    "split": "train",
+    "page_type": "건강검진 실시안내",
+    "url": "https://www.nhis.or.kr/nhis/healthin/wbhaca04500m01.do",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "nhis_home",
+    "brand_id": "nhis",
+    "split": "train",
+    "page_type": "메인",
+    "url": "https://www.nhis.or.kr/nhis/index.do",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "nhis_login",
+    "brand_id": "nhis",
+    "split": "train",
+    "page_type": "모바일 로그인 및 앱 이용 안내",
+    "url": "https://www.nhis.or.kr/nhis/etc/personalLoginPage.do",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "nhis_services",
+    "brand_id": "nhis",
+    "split": "validation",
+    "page_type": "민원 서비스찾기",
+    "url": "https://www.nhis.or.kr/nhis/minwon/minwonServiceBoard.do",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_daum",
+    "brand_id": "other",
+    "split": "train",
+    "page_type": "포털",
+    "url": "https://www.daum.net/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_epost",
+    "brand_id": "other",
+    "split": "validation",
+    "page_type": "다른 배송 서비스",
+    "url": "https://www.epost.go.kr/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_google",
+    "brand_id": "other",
+    "split": "validation",
+    "page_type": "검색 포털",
+    "url": "https://www.google.co.kr/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_hanjin",
+    "brand_id": "other",
+    "split": "train",
+    "page_type": "다른 택배사",
+    "url": "https://www.hanjin.com/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_kakao",
+    "brand_id": "other",
+    "split": "train",
+    "page_type": "카카오톡 공식 서비스 소개",
+    "url": "https://www.kakaocorp.com/page/service/service?content=kakaotalk-1",
+    "capture_driver": "chrome_cua"
+  },
+  {
+    "source_id": "other_korea",
+    "brand_id": "other",
+    "split": "train",
+    "page_type": "정책브리핑",
+    "url": "https://www.korea.kr/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_seoul",
+    "brand_id": "other",
+    "split": "train",
+    "page_type": "다른 공공기관",
+    "url": "https://www.seoul.go.kr/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_snu",
+    "brand_id": "other",
+    "split": "test",
+    "page_type": "대학교",
+    "url": "https://www.snu.ac.kr/",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_weather",
+    "brand_id": "other",
+    "split": "test",
+    "page_type": "다른 공공기관",
+    "url": "https://www.weather.go.kr/w/index.do",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "other_wikipedia",
+    "brand_id": "other",
+    "split": "train",
+    "page_type": "백과사전",
+    "url": "https://ko.wikipedia.org/wiki/위키백과:대문",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "police_crime_types",
+    "brand_id": "police",
+    "split": "validation",
+    "page_type": "사이버범죄 분류",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/cyber1",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "police_home",
+    "brand_id": "police",
+    "split": "train",
+    "page_type": "ECRM 메인",
+    "url": "https://ecrm.police.go.kr/minwon/main",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "police_process",
+    "brand_id": "police",
+    "split": "train",
+    "page_type": "사건처리 절차",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/process",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "police_qna",
+    "brand_id": "police",
+    "split": "test",
+    "page_type": "Q&A",
+    "url": "https://ecrm.police.go.kr/minwon/crs/quick/qna",
+    "capture_driver": "playwright"
+  },
+  {
+    "source_id": "police_report_guide",
+    "brand_id": "police",
+    "split": "train",
+    "page_type": "사이버범죄 신고 개인정보 취급 동의 초기 화면",
+    "url": "https://ecrm.police.go.kr/minwon/crs/consul_step1?rp=c",
+    "capture_driver": "playwright"
+  }
+]

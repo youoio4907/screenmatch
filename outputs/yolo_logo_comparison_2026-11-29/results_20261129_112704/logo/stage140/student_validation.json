@@ -1,0 +1,328 @@
+{
+  "samples": 24,
+  "target_samples": 10,
+  "other_samples": 14,
+  "target_top1_correct_without_rejection": 8,
+  "target_correct_accepted": 8,
+  "other_false_accepts": 0,
+  "other_correct_rejected": 14,
+  "overall_correct": 22,
+  "overall_accuracy": 0.9166666666666666,
+  "no_detections": 6,
+  "target_no_detections": 2,
+  "threshold": 0.8574068413505554,
+  "page_groups": 12,
+  "page_groups_all_views_correct": 11,
+  "per_brand": {
+    "naver": {
+      "correct": 2,
+      "total": 2
+    },
+    "police": {
+      "correct": 2,
+      "total": 2
+    },
+    "nhis": {
+      "correct": 2,
+      "total": 2
+    },
+    "gov24": {
+      "correct": 0,
+      "total": 2
+    },
+    "cjlogistics": {
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "predictions": [
+    {
+      "image_id": "cj_confirmation_w390",
+      "capture_group": "cj_confirmation",
+      "truth": "cjlogistics",
+      "nearest_brand": "cjlogistics",
+      "prediction": "cjlogistics",
+      "cosine_similarity": 0.9977064728736877,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "cj_confirmation_w412",
+      "capture_group": "cj_confirmation",
+      "truth": "cjlogistics",
+      "nearest_brand": "cjlogistics",
+      "prediction": "cjlogistics",
+      "cosine_similarity": 1.0,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "gov24_signup_w390",
+      "capture_group": "gov24_signup",
+      "truth": "gov24",
+      "nearest_brand": null,
+      "prediction": "unknown",
+      "cosine_similarity": null,
+      "threshold": 0.8574068413505554,
+      "detections": 0,
+      "accepted": false,
+      "correct": false
+    },
+    {
+      "image_id": "gov24_signup_w412",
+      "capture_group": "gov24_signup",
+      "truth": "gov24",
+      "nearest_brand": null,
+      "prediction": "unknown",
+      "cosine_similarity": null,
+      "threshold": 0.8574068413505554,
+      "detections": 0,
+      "accepted": false,
+      "correct": false
+    },
+    {
+      "image_id": "naver_signup_w390",
+      "capture_group": "naver_signup",
+      "truth": "naver",
+      "nearest_brand": "naver",
+      "prediction": "naver",
+      "cosine_similarity": 0.9918857216835022,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "naver_signup_w412",
+      "capture_group": "naver_signup",
+      "truth": "naver",
+      "nearest_brand": "naver",
+      "prediction": "naver",
+      "cosine_similarity": 0.9884821772575378,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "nhis_services_w390",
+      "capture_group": "nhis_services",
+      "truth": "nhis",
+      "nearest_brand": "nhis",
+      "prediction": "nhis",
+      "cosine_similarity": 0.9985754489898682,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "nhis_services_w412",
+      "capture_group": "nhis_services",
+      "truth": "nhis",
+      "nearest_brand": "nhis",
+      "prediction": "nhis",
+      "cosine_similarity": 0.9946396350860596,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "other_epost_w390",
+      "capture_group": "other_epost",
+      "truth": "other",
+      "nearest_brand": null,
+      "prediction": "unknown",
+      "cosine_similarity": null,
+      "threshold": 0.8574068413505554,
+      "detections": 0,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "other_epost_w412",
+      "capture_group": "other_epost",
+      "truth": "other",
+      "nearest_brand": null,
+      "prediction": "unknown",
+      "cosine_similarity": null,
+      "threshold": 0.8574068413505554,
+      "detections": 0,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "other_google_w390",
+      "capture_group": "other_google",
+      "truth": "other",
+      "nearest_brand": "gov24",
+      "prediction": "unknown",
+      "cosine_similarity": 0.6327919960021973,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "other_google_w412",
+      "capture_group": "other_google",
+      "truth": "other",
+      "nearest_brand": "gov24",
+      "prediction": "unknown",
+      "cosine_similarity": 0.553128719329834,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "police_crime_types_w390",
+      "capture_group": "police_crime_types",
+      "truth": "police",
+      "nearest_brand": "police",
+      "prediction": "police",
+      "cosine_similarity": 0.9985695481300354,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "police_crime_types_w412",
+      "capture_group": "police_crime_types",
+      "truth": "police",
+      "nearest_brand": "police",
+      "prediction": "police",
+      "cosine_similarity": 0.9980722069740295,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": true,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_comwel_w390",
+      "capture_group": "v2_other_comwel",
+      "truth": "other",
+      "nearest_brand": "police",
+      "prediction": "unknown",
+      "cosine_similarity": 0.5890625715255737,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_comwel_w412",
+      "capture_group": "v2_other_comwel",
+      "truth": "other",
+      "nearest_brand": "police",
+      "prediction": "unknown",
+      "cosine_similarity": 0.5801219344139099,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_epeople_w390",
+      "capture_group": "v2_other_epeople",
+      "truth": "other",
+      "nearest_brand": "cjlogistics",
+      "prediction": "unknown",
+      "cosine_similarity": 0.7293095588684082,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_epeople_w412",
+      "capture_group": "v2_other_epeople",
+      "truth": "other",
+      "nearest_brand": "cjlogistics",
+      "prediction": "unknown",
+      "cosine_similarity": 0.670598030090332,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_kca_w390",
+      "capture_group": "v2_other_kca",
+      "truth": "other",
+      "nearest_brand": "gov24",
+      "prediction": "unknown",
+      "cosine_similarity": 0.742263674736023,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_kca_w412",
+      "capture_group": "v2_other_kca",
+      "truth": "other",
+      "nearest_brand": "gov24",
+      "prediction": "unknown",
+      "cosine_similarity": 0.7704893350601196,
+      "threshold": 0.8574068413505554,
+      "detections": 1,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_kdca_w390",
+      "capture_group": "v2_other_kdca",
+      "truth": "other",
+      "nearest_brand": "police",
+      "prediction": "unknown",
+      "cosine_similarity": 0.8574058413505554,
+      "threshold": 0.8574068413505554,
+      "detections": 2,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_kdca_w412",
+      "capture_group": "v2_other_kdca",
+      "truth": "other",
+      "nearest_brand": "gov24",
+      "prediction": "unknown",
+      "cosine_similarity": 0.8259196877479553,
+      "threshold": 0.8574068413505554,
+      "detections": 2,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_koroad_w390",
+      "capture_group": "v2_other_koroad",
+      "truth": "other",
+      "nearest_brand": null,
+      "prediction": "unknown",
+      "cosine_similarity": null,
+      "threshold": 0.8574068413505554,
+      "detections": 0,
+      "accepted": false,
+      "correct": true
+    },
+    {
+      "image_id": "v2_other_koroad_w412",
+      "capture_group": "v2_other_koroad",
+      "truth": "other",
+      "nearest_brand": null,
+      "prediction": "unknown",
+      "cosine_similarity": null,
+      "threshold": 0.8574068413505554,
+      "detections": 0,
+      "accepted": false,
+      "correct": true
+    }
+  ]
+}

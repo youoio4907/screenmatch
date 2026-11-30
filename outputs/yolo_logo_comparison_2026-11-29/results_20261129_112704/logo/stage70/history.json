@@ -1,0 +1,112 @@
+[
+  {
+    "stage": 70,
+    "epoch": 1,
+    "loss": 0.854645616129825,
+    "validation_loss": 0.5945148468017578,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 1,
+    "threshold": 0.8294941054115296
+  },
+  {
+    "stage": 70,
+    "epoch": 5,
+    "loss": 0.1882699539786891,
+    "validation_loss": 0.3077671527862549,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 5,
+    "threshold": 0.8154296742210388
+  },
+  {
+    "stage": 70,
+    "epoch": 10,
+    "loss": 0.044435633640540276,
+    "validation_loss": 0.2255876064300537,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 10,
+    "threshold": 0.5605466829071045
+  },
+  {
+    "stage": 70,
+    "epoch": 15,
+    "loss": 0.013086794924579169,
+    "validation_loss": 0.21526676416397095,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 15,
+    "threshold": 0.5962605343589783
+  },
+  {
+    "stage": 70,
+    "epoch": 20,
+    "loss": 0.006734401061150588,
+    "validation_loss": 0.21330302953720093,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 20,
+    "threshold": 0.5879010425338745
+  },
+  {
+    "stage": 70,
+    "epoch": 25,
+    "loss": 0.0034746355867307436,
+    "validation_loss": 0.21684128046035767,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 20,
+    "threshold": 0.568109081817627
+  },
+  {
+    "stage": 70,
+    "epoch": 30,
+    "loss": 0.002846368159608621,
+    "validation_loss": 0.21471691131591797,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 20,
+    "threshold": 0.58466075522995
+  },
+  {
+    "stage": 70,
+    "epoch": 35,
+    "loss": 0.0027034942452844823,
+    "validation_loss": 0.2185850739479065,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 20,
+    "threshold": 0.6173881159553528
+  },
+  {
+    "stage": 70,
+    "epoch": 40,
+    "loss": 0.0024947760455114277,
+    "validation_loss": 0.21645182371139526,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 20,
+    "threshold": 0.6109598742256165
+  },
+  {
+    "stage": 70,
+    "epoch": 45,
+    "loss": 0.0020172878744472798,
+    "validation_loss": 0.2187216877937317,
+    "validation_target_accepted": 8,
+    "validation_top1": 8,
+    "validation_target_no_detections": 2,
+    "best_epoch": 20,
+    "threshold": 0.6150285468826294
+  }
+]

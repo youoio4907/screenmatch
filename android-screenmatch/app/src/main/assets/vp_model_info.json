@@ -1,0 +1,20 @@
+{
+  "student": "VisualPhishNet-distilled MobileNetV3-Small",
+  "references": 30,
+  "embedding_dimension": 256,
+  "brands": [
+    "naver",
+    "police",
+    "nhis",
+    "gov24",
+    "cjlogistics"
+  ],
+  "threshold": 0.9691382513771057,
+  "checkpoint_sha256": "c521a09a2d19d3e82506e6ec1286546a68d54ece3974dcb90a003adf77be3f4e",
+  "onnx_sha256": "755599b4d8f072fee0839545785a8a1d15c35e07c03027ae92e6cb3fdf1e5646",
+  "reference_sha256": "4ea897362ff1eae56f06f714103fb576adbd2d7d95f9519648197eb67e9b807c",
+  "preprocessing": "top-left square min(width,height), Pillow bicubic 224, ImageNet mean/std",
+  "retrieval": "max cosine per brand over original 30 training prototypes",
+  "retraining": false,
+  "application_version": "0.8.0"
+}

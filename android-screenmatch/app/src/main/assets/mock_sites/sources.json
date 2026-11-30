@@ -1,0 +1,42 @@
+[
+  {
+    "asset": "naver.png",
+    "image_id": "naver_login_w390",
+    "brand_id": "naver",
+    "source_file": "images/train/naver/naver_login_w390.png",
+    "source_url": "https://nid.naver.com/nidlogin.login",
+    "sha256": "08e1be26f1280b2a5678e5dfbbe50432089413c00b70ba86b28c7118a649be29"
+  },
+  {
+    "asset": "gov24.jpg",
+    "image_id": "gov24_home_w390",
+    "brand_id": "gov24",
+    "source_file": "images/train/gov24/gov24_home_w390.jpg",
+    "source_url": "https://plus.gov.kr/",
+    "sha256": "f4cbfaee888c38e05bc591e7ca2bd6088bc62fc96eecf689cfaa7bf6219a5e48"
+  },
+  {
+    "asset": "nhis.png",
+    "image_id": "nhis_home_w390",
+    "brand_id": "nhis",
+    "source_file": "images/train/nhis/nhis_home_w390.png",
+    "source_url": "https://www.nhis.or.kr/nhis/index.do",
+    "sha256": "8929eb27f3f9ef173c6f214e6021b6fbe8ef415e2c25559d8ca7e76b8cfe65bd"
+  },
+  {
+    "asset": "police.png",
+    "image_id": "police_home_w390",
+    "brand_id": "police",
+    "source_file": "images/train/police/police_home_w390.png",
+    "source_url": "https://ecrm.police.go.kr/minwon/main",
+    "sha256": "1127fdedb509d4bc8dcf643a1964469160f0caff4aca2dfd5129168344c5da0a"
+  },
+  {
+    "asset": "cjlogistics.png",
+    "image_id": "cj_tracking_w390",
+    "brand_id": "cjlogistics",
+    "source_file": "images/train/cjlogistics/cj_tracking_w390.png",
+    "source_url": "https://www.cjlogistics.com/ko/tool/parcel/tracking",
+    "sha256": "f5dc301e5c98500217f1f5131846d2ce880993f1a3fc5a4776d8b8b7d6ec1c59"
+  }
+]

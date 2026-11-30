@@ -1,0 +1,2260 @@
+{
+  "scope": "Primary website identity mark, including wordmarks; excludes utility icons, decorative illustrations, banner/product logos and plain page headings. No test annotations used.",
+  "annotation_method": "Assistant visual inspection of all 112 train/validation screenshots; coordinates checked using crop review sheets.",
+  "images": [
+    {
+      "image_id": "cj_confirmation_w390",
+      "file": "images/validation/cjlogistics/cj_confirmation_w390.png",
+      "split": "validation",
+      "capture_group": "cj_confirmation",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "d36351aebe8489b29710b4e6ef1e591871191260494708b4fa989269da647ee0",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_confirmation_w412",
+      "file": "images/validation/cjlogistics/cj_confirmation_w412.png",
+      "split": "validation",
+      "capture_group": "cj_confirmation",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "02c5c5a65878b97254b185ffa79fe31b916994c27501811130ab6f5ed39af9da",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_reservation_w390",
+      "file": "images/train/cjlogistics/cj_reservation_w390.png",
+      "split": "train",
+      "capture_group": "cj_reservation",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "88619cb186ca9de64c82fbe0f7ab5bb6672d29160e7e0d7ce1fb3543e4864571",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_reservation_w412",
+      "file": "images/train/cjlogistics/cj_reservation_w412.png",
+      "split": "train",
+      "capture_group": "cj_reservation",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "aa72c23155b80bce857f88b4641cedb9e8202c2ed2d361d346605bc6a060d5c0",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_return_w390",
+      "file": "images/train/cjlogistics/cj_return_w390.png",
+      "split": "train",
+      "capture_group": "cj_return",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "13f8b5b4480ac372a5d7e4c12238f2c0973866c401b23c207aaf44e1f7342264",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_return_w412",
+      "file": "images/train/cjlogistics/cj_return_w412.png",
+      "split": "train",
+      "capture_group": "cj_return",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "9d05e0d6d719689d33cbeba3899c06bfd9c2a96ea9ffc4857116f871c6ad4d48",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_tracking_w390",
+      "file": "images/train/cjlogistics/cj_tracking_w390.png",
+      "split": "train",
+      "capture_group": "cj_tracking",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "f5dc301e5c98500217f1f5131846d2ce880993f1a3fc5a4776d8b8b7d6ec1c59",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "cj_tracking_w412",
+      "file": "images/train/cjlogistics/cj_tracking_w412.png",
+      "split": "train",
+      "capture_group": "cj_tracking",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "f702c8cd90bc0149ee7844eb7da40713e8be73ca665affe946236f1400ee09cd",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_cj_contacts_w390",
+      "file": "images/train/cjlogistics/v2_cj_contacts_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_cj_contacts",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "d90ef86b39d680d83a0ef434bb88a0f06c86f6e389f6b6a9c480f8606bf7ad9a",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_cj_contacts_w412",
+      "file": "images/train/cjlogistics/v2_cj_contacts_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_cj_contacts",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "079d56bf5c3ecd77e896c8d957cdf5d440b7f2a435f6363935283c1e0119bc1d",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_cj_privacy_w390",
+      "file": "images/train/cjlogistics/v2_cj_privacy_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_cj_privacy",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "1fcc62ed233897563d75d6866a3cdcc12c58d39636a0e4410aa0bb86164cac8e",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_cj_privacy_w412",
+      "file": "images/train/cjlogistics/v2_cj_privacy_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_cj_privacy",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "092026d82ae348f08db4c666f232e896e10d39a9104ba285336333297e07143c",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_cj_terms_w390",
+      "file": "images/train/cjlogistics/v2_cj_terms_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_cj_terms",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "18c444aa96d6edd33d0fe7a27945c243e8b2a71f7dee2759e028b2880d44ae98",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_cj_terms_w412",
+      "file": "images/train/cjlogistics/v2_cj_terms_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_cj_terms",
+      "brand_id": "cjlogistics",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "5daa4ddaf0292ba6fb784c7cd8f422dbbaf31b11992663d09b926e9b8c150538",
+      "boxes_xyxy": [
+        [
+          12,
+          6,
+          100,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_benefits_w390",
+      "file": "images/train/gov24/gov24_benefits_w390.jpg",
+      "split": "train",
+      "capture_group": "gov24_benefits",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "43e46655084a1db86c4c58c6a22247f440826bb837cf31fb87688731d0265ad6",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_benefits_w412",
+      "file": "images/train/gov24/gov24_benefits_w412.jpg",
+      "split": "train",
+      "capture_group": "gov24_benefits",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "66da0ad2445c5b7bc8235a786f28805a185d8fd6719c16684664b48a5be32c1c",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_home_w390",
+      "file": "images/train/gov24/gov24_home_w390.jpg",
+      "split": "train",
+      "capture_group": "gov24_home",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "f4cbfaee888c38e05bc591e7ca2bd6088bc62fc96eecf689cfaa7bf6219a5e48",
+      "boxes_xyxy": [
+        [
+          14,
+          46,
+          112,
+          80
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_home_w412",
+      "file": "images/train/gov24/gov24_home_w412.jpg",
+      "split": "train",
+      "capture_group": "gov24_home",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "8005bd866c174b320111dd301f7f4fb7c648de78ad9dfa9d037f177269d08a8b",
+      "boxes_xyxy": [
+        [
+          14,
+          46,
+          112,
+          80
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_land_register_w390",
+      "file": "images/train/gov24/gov24_land_register_w390.jpg",
+      "split": "train",
+      "capture_group": "gov24_land_register",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "e8942bd4b106f01421a94ada453ddfebd340d1c48ac0fd245dbdd0f4eccd6cd2",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_land_register_w412",
+      "file": "images/train/gov24/gov24_land_register_w412.jpg",
+      "split": "train",
+      "capture_group": "gov24_land_register",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "4273ff5c5190b2d9f9fb3a688b4d0b256e625833ebd799faa439c7de576a7b2e",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_signup_w390",
+      "file": "images/validation/gov24/gov24_signup_w390.jpg",
+      "split": "validation",
+      "capture_group": "gov24_signup",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "da70988a2f1f6330a3229e4a508a4a63a38a4486c36897e6d59c8e190c35c8ab",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "gov24_signup_w412",
+      "file": "images/validation/gov24/gov24_signup_w412.jpg",
+      "split": "validation",
+      "capture_group": "gov24_signup",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "335262510d220ec6d0d1b305d125a73d21addd43d8b02c62e2eb7262099cc356",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_gov24_notice_w390",
+      "file": "images/train/gov24/v2_gov24_notice_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_gov24_notice",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "3c7315a9793068b2a74dd4959da3c22d7e35a8e887a79088bd4a28fa90e0cbc2",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_gov24_notice_w412",
+      "file": "images/train/gov24/v2_gov24_notice_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_gov24_notice",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "8c7ac7e80ef4fb1182c72479acf863ece3e7d2a5cec15c301ba3459c8f5d4a6d",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_gov24_privacy_w390",
+      "file": "images/train/gov24/v2_gov24_privacy_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_gov24_privacy",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "8546c43f90e2fd0a249562a65f64519e3e5755a326985af79e7aa494031a39a0",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_gov24_privacy_w412",
+      "file": "images/train/gov24/v2_gov24_privacy_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_gov24_privacy",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "af2f58f5884b7ba9ff10593a9c15e7ab6c0261cb7d1b3cf75fa1265d88aa2508",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_gov24_terms_w390",
+      "file": "images/train/gov24/v2_gov24_terms_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_gov24_terms",
+      "brand_id": "gov24",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "70824e3253ec4e2a7dc8b8e8e38b7d7df91694c9bdde35aa69f93b9f3d820f6b",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_gov24_terms_w412",
+      "file": "images/train/gov24/v2_gov24_terms_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_gov24_terms",
+      "brand_id": "gov24",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "417b94a9229ff5af0a46c92a75b19947b62f03bf2b1443c0f5ab987365fb6112",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_find_id_w390",
+      "file": "images/train/naver/naver_find_id_w390.png",
+      "split": "train",
+      "capture_group": "naver_find_id",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "42807d3e92ff4f3ac576b38037a1d05f184c922c0c38a0e5c961e7eb5f002f7a",
+      "boxes_xyxy": [
+        [
+          20,
+          17,
+          40,
+          37
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_find_id_w412",
+      "file": "images/train/naver/naver_find_id_w412.png",
+      "split": "train",
+      "capture_group": "naver_find_id",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "06f07214b04eb264144d763014fa53c51ee4f619425e06fdf8a82cf9b1e8c6eb",
+      "boxes_xyxy": [
+        [
+          20,
+          17,
+          40,
+          37
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_find_pw_w390",
+      "file": "images/train/naver/naver_find_pw_w390.png",
+      "split": "train",
+      "capture_group": "naver_find_pw",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "c0f23a182bbaed337c7fb1ff8b2c171c099ac25280b66db3b2e3fdea9543d535",
+      "boxes_xyxy": [
+        [
+          20,
+          17,
+          40,
+          37
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_find_pw_w412",
+      "file": "images/train/naver/naver_find_pw_w412.png",
+      "split": "train",
+      "capture_group": "naver_find_pw",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "70c5014a11addf4a7b664466d5ae4f38498a6fbbd53a4b0fd0e8124ce8c4ba72",
+      "boxes_xyxy": [
+        [
+          20,
+          17,
+          40,
+          37
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_login_w390",
+      "file": "images/train/naver/naver_login_w390.png",
+      "split": "train",
+      "capture_group": "naver_login",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "08e1be26f1280b2a5678e5dfbbe50432089413c00b70ba86b28c7118a649be29",
+      "boxes_xyxy": [
+        [
+          130,
+          28,
+          260,
+          60
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_login_w412",
+      "file": "images/train/naver/naver_login_w412.png",
+      "split": "train",
+      "capture_group": "naver_login",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "4a5c28bf283b1f599429fede594197ac1e44dfc2ef92e967409a6f3ea5c0c06a",
+      "boxes_xyxy": [
+        [
+          141,
+          28,
+          271,
+          60
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_signup_w390",
+      "file": "images/validation/naver/naver_signup_w390.png",
+      "split": "validation",
+      "capture_group": "naver_signup",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "3fc138f3909d3a0e694bf003f57f52b6fc7690e8a136f5aaa3f18ab60c188f81",
+      "boxes_xyxy": [
+        [
+          18,
+          17,
+          96,
+          38
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "naver_signup_w412",
+      "file": "images/validation/naver/naver_signup_w412.png",
+      "split": "validation",
+      "capture_group": "naver_signup",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "cb6dc0a244546a6d8409e07841a7615034a1124cd04cbcdd67708329eab735f3",
+      "boxes_xyxy": [
+        [
+          18,
+          17,
+          96,
+          38
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_naver_privacy_w390",
+      "file": "images/train/naver/v2_naver_privacy_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_naver_privacy",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "e984212fb406d6d90de4ca33040631b912b7bd8e25a764fce31b383ab8bea14f",
+      "boxes_xyxy": [
+        [
+          19,
+          11,
+          51,
+          43
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_naver_privacy_w412",
+      "file": "images/train/naver/v2_naver_privacy_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_naver_privacy",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "92a4d874f7d7faf8b61b24fff613d5bf359f5d8722d02d712a386c719bab3dcf",
+      "boxes_xyxy": [
+        [
+          19,
+          11,
+          51,
+          43
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_naver_security_w390",
+      "file": "images/train/naver/v2_naver_security_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_naver_security",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "e16b00aa30e874f089c01cc04af7145f35f70e707ae1a74565a18e9819d497a1",
+      "boxes_xyxy": [
+        [
+          19,
+          11,
+          51,
+          43
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_naver_security_w412",
+      "file": "images/train/naver/v2_naver_security_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_naver_security",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "dfbc74791e7437d92922a1ab38ba17dd2d22174a724c5fd8a717c488157d602f",
+      "boxes_xyxy": [
+        [
+          19,
+          11,
+          51,
+          43
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_naver_terms_w390",
+      "file": "images/train/naver/v2_naver_terms_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_naver_terms",
+      "brand_id": "naver",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "eafe99a25b26dbd511e5be5f41a4406581e69141f8bf42b4c1c23bd53fed6793",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_naver_terms_w412",
+      "file": "images/train/naver/v2_naver_terms_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_naver_terms",
+      "brand_id": "naver",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "bb6c18c5adff896ac2b6d112344fe74af1650d6379755950d1535750a5f947d5",
+      "boxes_xyxy": [],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_checkup_w390",
+      "file": "images/train/nhis/nhis_checkup_w390.png",
+      "split": "train",
+      "capture_group": "nhis_checkup",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "b91c297d8863dda51fd4bf165edfc4c65d8c431f1aa2eb3ed5ff52294b94284c",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_checkup_w412",
+      "file": "images/train/nhis/nhis_checkup_w412.png",
+      "split": "train",
+      "capture_group": "nhis_checkup",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "34d25cc25da98e09714f98d1545fc6c292c2335d765e9f27bf95d04dfa68b889",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_home_w390",
+      "file": "images/train/nhis/nhis_home_w390.png",
+      "split": "train",
+      "capture_group": "nhis_home",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "8929eb27f3f9ef173c6f214e6021b6fbe8ef415e2c25559d8ca7e76b8cfe65bd",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_home_w412",
+      "file": "images/train/nhis/nhis_home_w412.png",
+      "split": "train",
+      "capture_group": "nhis_home",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "f07f25356b1c8bf75fc269496b637824e7f7d18f4d2aa88af9ed3de7bb046c26",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_login_w390",
+      "file": "images/train/nhis/nhis_login_w390.png",
+      "split": "train",
+      "capture_group": "nhis_login",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "c0d059795cb812a37c5d2ec3b1f382ad93da279485de9a1b8846ff52b440e27c",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_login_w412",
+      "file": "images/train/nhis/nhis_login_w412.png",
+      "split": "train",
+      "capture_group": "nhis_login",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "51f0c9cfbb125fc25c26882c1e816a57b6342da72e2e8c7c88c4957d692274ec",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_services_w390",
+      "file": "images/validation/nhis/nhis_services_w390.png",
+      "split": "validation",
+      "capture_group": "nhis_services",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "441cfc27ae598c5853f1b61e6bef5b88ac1460d1ceef0151a0c4cd722558079d",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "nhis_services_w412",
+      "file": "images/validation/nhis/nhis_services_w412.png",
+      "split": "validation",
+      "capture_group": "nhis_services",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "1dea9dab123fe4d585de7c3475aad94a578db4039c27416a0ecac7a05c97c98f",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_nhis_calculator_w390",
+      "file": "images/train/nhis/v2_nhis_calculator_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_nhis_calculator",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "03855c9e62a676edd76cd842d3f644f156f0057b59bbe9dafcf8bcf9cc758d78",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_nhis_calculator_w412",
+      "file": "images/train/nhis/v2_nhis_calculator_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_nhis_calculator",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "ddbe618982a5c1957a22420483ede2d6dc3cb6aeb098f17fe6771d735e65f157",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_nhis_privacy_w390",
+      "file": "images/train/nhis/v2_nhis_privacy_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_nhis_privacy",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "5058e8589593b0b1ae305a0efb609d7f92986d89b46ca189aa77486300dcff5f",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_nhis_privacy_w412",
+      "file": "images/train/nhis/v2_nhis_privacy_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_nhis_privacy",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "2287c9c631c9d525be654421325bcf2735bb5172145bd9f26d4e534756f1f6a1",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_nhis_terms_w390",
+      "file": "images/train/nhis/v2_nhis_terms_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_nhis_terms",
+      "brand_id": "nhis",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "b30d3b4d7283fcd304978715c306965a1e6843dfd69b0758b41fac76ec292fe3",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_nhis_terms_w412",
+      "file": "images/train/nhis/v2_nhis_terms_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_nhis_terms",
+      "brand_id": "nhis",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "1c371d30dffe1e0ea8764403c003bb477ec599083412686faa9d816eee57fb59",
+      "boxes_xyxy": [
+        [
+          15,
+          126,
+          118,
+          165
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_daum_w390",
+      "file": "images/train/other/other_daum_w390.png",
+      "split": "train",
+      "capture_group": "other_daum",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "0487c6cc3256197ecdcd8b27dc325c76673333d8f8814740c4fa09e1455ef0ca",
+      "boxes_xyxy": [
+        [
+          37,
+          60,
+          64,
+          90
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_daum_w412",
+      "file": "images/train/other/other_daum_w412.png",
+      "split": "train",
+      "capture_group": "other_daum",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "9d6b6b7eb4c0d2f8a7c0cb3315d09324cb950a776c96b7c00d695b8ee0fb0b94",
+      "boxes_xyxy": [
+        [
+          37,
+          60,
+          64,
+          90
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_epost_w390",
+      "file": "images/validation/other/other_epost_w390.png",
+      "split": "validation",
+      "capture_group": "other_epost",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "804e07ccb27c7351e259470c372a64c4910b77d93a6d135f2a2bf9fc3e45e9ee",
+      "boxes_xyxy": [
+        [
+          151,
+          12,
+          243,
+          38
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_epost_w412",
+      "file": "images/validation/other/other_epost_w412.png",
+      "split": "validation",
+      "capture_group": "other_epost",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "4d8d4f8cbcad144fc1d21313c6567c630cf0c844560df1496c36003767b0f314",
+      "boxes_xyxy": [
+        [
+          162,
+          12,
+          254,
+          38
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_google_w390",
+      "file": "images/validation/other/other_google_w390.png",
+      "split": "validation",
+      "capture_group": "other_google",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "f20e24297517eec691763a969b7aa3a63e20358a406ba059dfab85dd7bd1f669",
+      "boxes_xyxy": [
+        [
+          111,
+          110,
+          276,
+          161
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_google_w412",
+      "file": "images/validation/other/other_google_w412.png",
+      "split": "validation",
+      "capture_group": "other_google",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "fad54836657ce4ca618a051ef4fcdb6a4c58291e592fdaa07cd69331e910f25a",
+      "boxes_xyxy": [
+        [
+          122,
+          110,
+          287,
+          161
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_hanjin_w390",
+      "file": "images/train/other/other_hanjin_w390.png",
+      "split": "train",
+      "capture_group": "other_hanjin",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "07e75d6ec0e1ff36a9d9b8096a2e25ab9568e3970b48b7ed80821401544bb470",
+      "boxes_xyxy": [
+        [
+          137,
+          31,
+          268,
+          62
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_hanjin_w412",
+      "file": "images/train/other/other_hanjin_w412.png",
+      "split": "train",
+      "capture_group": "other_hanjin",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "40ba5f386f4581baf2d7c878bdba1b770d053e3d95be7d1e6188a2058190684c",
+      "boxes_xyxy": [
+        [
+          148,
+          31,
+          279,
+          62
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_kakao_w390",
+      "file": "images/train/other/other_kakao_w390.jpg",
+      "split": "train",
+      "capture_group": "other_kakao",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "2d05e0cda00195f9a3a54d3b1e5e9e156f723f336548ce1157f0f2818fb21063",
+      "boxes_xyxy": [
+        [
+          17,
+          17,
+          84,
+          41
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_kakao_w412",
+      "file": "images/train/other/other_kakao_w412.jpg",
+      "split": "train",
+      "capture_group": "other_kakao",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "ae68f43a9e92459e15d1e0152cc4ac37477186ed09b38f6bc34a2c0415199bb6",
+      "boxes_xyxy": [
+        [
+          17,
+          17,
+          84,
+          41
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_korea_w390",
+      "file": "images/train/other/other_korea_w390.png",
+      "split": "train",
+      "capture_group": "other_korea",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "9caed8234fd47a022e2e22510abe9e305fbc11d91519a8779cf1eb2bb47e1f14",
+      "boxes_xyxy": [
+        [
+          12,
+          40,
+          113,
+          81
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_korea_w412",
+      "file": "images/train/other/other_korea_w412.png",
+      "split": "train",
+      "capture_group": "other_korea",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "31ee8e6e06c5420b57aa1c516678d320b3316aa3f8c3329f2734fdea48c07fe3",
+      "boxes_xyxy": [
+        [
+          12,
+          40,
+          113,
+          81
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_seoul_w390",
+      "file": "images/train/other/other_seoul_w390.png",
+      "split": "train",
+      "capture_group": "other_seoul",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "a77c0c3e85f2e345fb5da7408aa0adc8ffa3d55fb56bc328b590fbd10a923c4e",
+      "boxes_xyxy": [
+        [
+          7,
+          97,
+          113,
+          129
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_seoul_w412",
+      "file": "images/train/other/other_seoul_w412.png",
+      "split": "train",
+      "capture_group": "other_seoul",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "49bf7d62b8e9277d13e80258eda32ba6930575b7a7536e107a7aaf542b631e20",
+      "boxes_xyxy": [
+        [
+          7,
+          97,
+          113,
+          129
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_wikipedia_w390",
+      "file": "images/train/other/other_wikipedia_w390.png",
+      "split": "train",
+      "capture_group": "other_wikipedia",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "5e394ab339201074a35b1807fd19004a858b703eee6b3891552b85290662e6ca",
+      "boxes_xyxy": [
+        [
+          50,
+          10,
+          177,
+          43
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "other_wikipedia_w412",
+      "file": "images/train/other/other_wikipedia_w412.png",
+      "split": "train",
+      "capture_group": "other_wikipedia",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "4653d5b330477a909b7d8fb985b9ea8875f7dc11205d49320c701fa78f61fa06",
+      "boxes_xyxy": [
+        [
+          50,
+          10,
+          177,
+          43
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_comwel_w390",
+      "file": "images/validation/other/v2_other_comwel_w390.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_comwel",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "d973d9cd4faa58a116c61683f77e874f864b71234a673f5ac31de5750dab9b2c",
+      "boxes_xyxy": [
+        [
+          26,
+          26,
+          194,
+          56
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_comwel_w412",
+      "file": "images/validation/other/v2_other_comwel_w412.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_comwel",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "01f5273dc82328d09b095567f786b4099058f29fbb68f234ad4e392e1f9fe61f",
+      "boxes_xyxy": [
+        [
+          26,
+          26,
+          194,
+          56
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_epeople_w390",
+      "file": "images/validation/other/v2_other_epeople_w390.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_epeople",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "3a85a2f2da7be0032ec71ac6e5fa94541a58afadadf5e3a92ab3c106b4a0ba2c",
+      "boxes_xyxy": [
+        [
+          14,
+          43,
+          129,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_epeople_w412",
+      "file": "images/validation/other/v2_other_epeople_w412.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_epeople",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "476779cbf5e90ee3e6d6bab2f3aa71ba8f169666f41b18dc6a8e5713ad385ce7",
+      "boxes_xyxy": [
+        [
+          14,
+          43,
+          129,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_ftc_w390",
+      "file": "images/train/other/v2_other_ftc_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_ftc",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "ca700196f7d1f5ca990f95dcdec397bc4f75db7674312214c9f7454727f96d91",
+      "boxes_xyxy": [
+        [
+          14,
+          48,
+          153,
+          84
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_ftc_w412",
+      "file": "images/train/other/v2_other_ftc_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_ftc",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "140b789580b15cc0e06476865d6695c81306391cda5ae6ed24ef715b4a6dddb8",
+      "boxes_xyxy": [
+        [
+          14,
+          48,
+          153,
+          84
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_hira_privacy_w390",
+      "file": "images/train/other/v2_other_hira_privacy_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_hira_privacy",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "fbbd2d1fb12dee2ac108c26e935ab326bf0277ebd7ec0a50af6c69e1730d9309",
+      "boxes_xyxy": [
+        [
+          23,
+          81,
+          200,
+          125
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_hira_privacy_w412",
+      "file": "images/train/other/v2_other_hira_privacy_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_hira_privacy",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "85684fd783347618569f6983b36889522798d8cc91b9fe8e246f070f6d4ee868",
+      "boxes_xyxy": [
+        [
+          23,
+          81,
+          200,
+          125
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kakao_terms_w390",
+      "file": "images/train/other/v2_other_kakao_terms_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_kakao_terms",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "568408160dbfe5b2db5ff54028d0227aa7df9a5e427a0c29b267db0231430c6c",
+      "boxes_xyxy": [
+        [
+          12,
+          14,
+          74,
+          40
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kakao_terms_w412",
+      "file": "images/train/other/v2_other_kakao_terms_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_kakao_terms",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "468a51df9bda243c1e0d8428edfec69803d12d803e822c0cf8d4e6303ea57d77",
+      "boxes_xyxy": [
+        [
+          12,
+          14,
+          74,
+          40
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kca_w390",
+      "file": "images/validation/other/v2_other_kca_w390.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_kca",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "d274b7937e957d3c438dfd65206b21af03ef1c6585bf56af0b30915b4e0192db",
+      "boxes_xyxy": [
+        [
+          12,
+          46,
+          200,
+          105
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kca_w412",
+      "file": "images/validation/other/v2_other_kca_w412.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_kca",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "a247b5889a0f37055432c95473b1a68cb7dc2b38968db213de3039b2c7e55f15",
+      "boxes_xyxy": [
+        [
+          12,
+          46,
+          200,
+          105
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kdca_w390",
+      "file": "images/validation/other/v2_other_kdca_w390.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_kdca",
+      "brand_id": "other",
+      "image_size": [
+        440,
+        952
+      ],
+      "sha256": "a7a3406b6f857bb755a50006beb6c22a89ef24fd5475c0486649225ab042a206",
+      "boxes_xyxy": [
+        [
+          10,
+          43,
+          137,
+          81
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kdca_w412",
+      "file": "images/validation/other/v2_other_kdca_w412.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_kdca",
+      "brand_id": "other",
+      "image_size": [
+        440,
+        977
+      ],
+      "sha256": "60fffd9ece34881e7d4e02c76fda3aedc09dce7efd76859f8748d414667cbba2",
+      "boxes_xyxy": [
+        [
+          10,
+          43,
+          137,
+          81
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kisa_w390",
+      "file": "images/train/other/v2_other_kisa_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_kisa",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "0236c84e2666f436e65449bd4a5a0b64c27310a5e61643c6ae671460b50141c3",
+      "boxes_xyxy": [
+        [
+          14,
+          12,
+          71,
+          46
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_kisa_w412",
+      "file": "images/train/other/v2_other_kisa_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_kisa",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "93cb18971ed5c7615b3f43c89d33c0a07f33530bb6da7f4222adfc500a329f59",
+      "boxes_xyxy": [
+        [
+          14,
+          12,
+          71,
+          46
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_koroad_w390",
+      "file": "images/validation/other/v2_other_koroad_w390.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_koroad",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "592a100e70505aae63638db85d9f0079f0c2a76b4c20555842a4bcd47988abcf",
+      "boxes_xyxy": [
+        [
+          27,
+          107,
+          234,
+          145
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_koroad_w412",
+      "file": "images/validation/other/v2_other_koroad_w412.jpg",
+      "split": "validation",
+      "capture_group": "v2_other_koroad",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "c6077889c3eab1605bb71512035f001cd7f60a5d885fdaa919e84a6d817d53a5",
+      "boxes_xyxy": [
+        [
+          27,
+          142,
+          234,
+          180
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_lotte_w390",
+      "file": "images/train/other/v2_other_lotte_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_lotte",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "bc622722a0923105472cbd235ab26b7427b8757541c3949c3962ae245d346adc",
+      "boxes_xyxy": [
+        [
+          18,
+          12,
+          146,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_lotte_w412",
+      "file": "images/train/other/v2_other_lotte_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_lotte",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "dbce1f4625bec177d1f2b92f2ba8e1175b5ddacc1676e31ffc8abf716143adfc",
+      "boxes_xyxy": [
+        [
+          18,
+          12,
+          146,
+          44
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_microsoft_login_w390",
+      "file": "images/train/other/v2_other_microsoft_login_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_microsoft_login",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "57f3634f80fbef22f184de65752ff6d069d0217ffa20eeeeeed7b76990422ae7",
+      "boxes_xyxy": [
+        [
+          137,
+          21,
+          255,
+          51
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_microsoft_login_w412",
+      "file": "images/train/other/v2_other_microsoft_login_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_microsoft_login",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "c253e84563fb0cf6a1458b006ce17de9923deeee1c03ce4b4df7e0033c7be1e1",
+      "boxes_xyxy": [
+        [
+          148,
+          21,
+          266,
+          51
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_nice_w390",
+      "file": "images/train/other/v2_other_nice_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_nice",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "f1c9f9cfdb86cf77eb689dc2cfa3594d87ef5cd1c199e64ce7a035b53f806bd5",
+      "boxes_xyxy": [
+        [
+          7,
+          14,
+          90,
+          45
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_nice_w412",
+      "file": "images/train/other/v2_other_nice_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_nice",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "3544b4a9bcb7904edc73d035ac5d0b07bb21bb26238d903e5041b163f27023c3",
+      "boxes_xyxy": [
+        [
+          7,
+          14,
+          90,
+          45
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_nps_w390",
+      "file": "images/train/other/v2_other_nps_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_other_nps",
+      "brand_id": "other",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "a837aa13491fdcca8fccf78c91eb46176682823aa17ceb966d8d927219d23a19",
+      "boxes_xyxy": [
+        [
+          14,
+          46,
+          157,
+          88
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_other_nps_w412",
+      "file": "images/train/other/v2_other_nps_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_other_nps",
+      "brand_id": "other",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "10ad87adce6c0725975b2c9d8b5eaefc0e5a1a21124a1e70f46f844527330f8a",
+      "boxes_xyxy": [
+        [
+          14,
+          46,
+          157,
+          88
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_crime_types_w390",
+      "file": "images/validation/police/police_crime_types_w390.png",
+      "split": "validation",
+      "capture_group": "police_crime_types",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "cbb4e4828a7a8fc79f62663bc172dd9d5b5cf0d786de7df23c0486882dc41dae",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_crime_types_w412",
+      "file": "images/validation/police/police_crime_types_w412.png",
+      "split": "validation",
+      "capture_group": "police_crime_types",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "98da1a782a3c97df4efad20776f33fe1d868db5fda9f819a6ef27afb0bfa29e7",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_home_w390",
+      "file": "images/train/police/police_home_w390.png",
+      "split": "train",
+      "capture_group": "police_home",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "1127fdedb509d4bc8dcf643a1964469160f0caff4aca2dfd5129168344c5da0a",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_home_w412",
+      "file": "images/train/police/police_home_w412.png",
+      "split": "train",
+      "capture_group": "police_home",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "b4ae1547a8b14684125f3c76d5733befd2b7875b0529e9abe197f45e212e25ce",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_process_w390",
+      "file": "images/train/police/police_process_w390.png",
+      "split": "train",
+      "capture_group": "police_process",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "276fc82e76f3189d60ca797f0e0e95cc43f0c54c2141f583ff0fb7b102e95de0",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_process_w412",
+      "file": "images/train/police/police_process_w412.png",
+      "split": "train",
+      "capture_group": "police_process",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "6025faa4689deab6b8ec25f3ff2542a42526e37ebba3c4b1468a895868d03eb7",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_report_guide_w390",
+      "file": "images/train/police/police_report_guide_w390.png",
+      "split": "train",
+      "capture_group": "police_report_guide",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "9122624899c1b7755e7a5503d55e039c1932d71e408b3f41007747f90db0e2de",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "police_report_guide_w412",
+      "file": "images/train/police/police_report_guide_w412.png",
+      "split": "train",
+      "capture_group": "police_report_guide",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "88fb0cfb1e5986cca6dfc310c83781bb42ab8cc9b0e97d267883afd6514ebd0d",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_police_notice_w390",
+      "file": "images/train/police/v2_police_notice_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_police_notice",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "e400ec87b589c8705213d5bc7a32d815cb0529d38472296ea6aafe93c5b9e1f1",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_police_notice_w412",
+      "file": "images/train/police/v2_police_notice_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_police_notice",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "b65351c0a7ed25a8e172085b443d40dd53138406805413103e61645a079ffb8d",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_police_sns_w390",
+      "file": "images/train/police/v2_police_sns_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_police_sns",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "f08f3a89c2c69186fbe3d21af4330b354e96eae86fc81a08463e83522171f1f3",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_police_sns_w412",
+      "file": "images/train/police/v2_police_sns_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_police_sns",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "9bd81ba869b5e84dc2c47257c955c61f765d516c2052049e266ec3c9be854624",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_police_victim_w390",
+      "file": "images/train/police/v2_police_victim_w390.jpg",
+      "split": "train",
+      "capture_group": "v2_police_victim",
+      "brand_id": "police",
+      "image_size": [
+        390,
+        844
+      ],
+      "sha256": "4041774e9d1808116946601ea31bac1befd678ecf569e30a8d1ff07aea7190fd",
+      "boxes_xyxy": [
+        [
+          91,
+          51,
+          299,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    },
+    {
+      "image_id": "v2_police_victim_w412",
+      "file": "images/train/police/v2_police_victim_w412.jpg",
+      "split": "train",
+      "capture_group": "v2_police_victim",
+      "brand_id": "police",
+      "image_size": [
+        412,
+        915
+      ],
+      "sha256": "5034d5b81da2a54075142b82a3d447d4486194d8e05213d43910966822fce341",
+      "boxes_xyxy": [
+        [
+          102,
+          51,
+          310,
+          87
+        ]
+      ],
+      "review_status": "assistant_visual_review_completed"
+    }
+  ]
+}

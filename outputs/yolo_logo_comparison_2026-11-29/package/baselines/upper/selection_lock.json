@@ -1,0 +1,8 @@
+{
+  "best_epoch": 5,
+  "epochs_run": 30,
+  "threshold": 0.951243744922638,
+  "checkpoint_sha256": "618037b32936614da933d1a90788c3d849bd6eadb6dac4d1148908eb2adb6722",
+  "time_utc": "2026-11-29T10:42:21.478606+00:00",
+  "tests_used_for_selection": false
+}

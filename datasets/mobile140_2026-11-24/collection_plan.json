@@ -1,0 +1,31 @@
+{
+  "base_images": 70,
+  "additional_images_target": 70,
+  "additional_page_groups": 35,
+  "additional_split_counts": {
+    "train": 46,
+    "validation": 10,
+    "test_new": 14
+  },
+  "expected_total_split_counts": {
+    "train": 88,
+    "validation": 24,
+    "test": 14,
+    "test_new": 14
+  },
+  "image_sizes": [
+    [
+      390,
+      844
+    ],
+    [
+      412,
+      915
+    ]
+  ],
+  "teacher": "run01 frozen CLIP and projection head",
+  "student_initialization": "run01/student_fp32.pt",
+  "loss": "same cosine distillation as run01",
+  "old_test_role": "regression comparison, already inspected",
+  "new_test_role": "held out until checkpoint and threshold frozen"
+}
