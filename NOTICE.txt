@@ -1,0 +1,16 @@
+ScreenMatch Lab 0.8 uses a YOLO11n logo detector trained with Ultralytics 8.4.220
+(AGPL-3.0; license copied alongside), and a CLIP-distilled MobileNetV3-Small
+retrieval student. The project-specific trained checkpoints and training-only
+reference DB are preserved in the experiment outputs; hashes are recorded in
+logo_model_info.json. Ultralytics: https://github.com/ultralytics/ultralytics
+Torchvision: https://github.com/pytorch/vision (BSD-3-Clause)
+
+A second MobileNetV3-Small retrieval student distilled from VisualPhishNet is
+also bundled, with the original 30 training prototypes and threshold. Its
+hashes are in vp_model_info.json. The undistilled v0.6 VGG teacher remains only
+in baseline artifacts. The historical PhishingBaseline CC0 notice is preserved.
+
+Runtime dependencies:
+- ONNX Runtime by Microsoft (MIT; license and notices alongside)
+- Google ML Kit: https://developers.google.com/ml-kit/terms
+- AndroidX / desugar_jdk_libs: see dependency notices and upstream sources.
